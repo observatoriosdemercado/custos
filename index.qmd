@@ -1,0 +1,371 @@
+---
+title: "Índice de Custo de Produção de Mangas e Uvas"
+subtitle: "Vale do Submédio São Francisco — ICP-M e ICP-U"
+author: "João Ricardo F. de Lima"
+date: "today"
+editor: source
+lang: pt
+language:
+  toc-title-document: '<a href="https://observatoriosdemercado.github.io/manga/" target="_blank"><img src="logo_embrapa.jpg" alt="Logotipo Embrapa" width="150"></a>'
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    code-fold: true
+    embed-resources: true
+    page-layout: full
+    fig-width: 12
+    fig-height: 6
+    fig-align: center
+    df-print: paged
+    fontsize: 13pt
+theme:
+  light: flatly
+execute:
+  echo: true
+  message: false
+  warning: false
+  cache: false
+---
+
+> **Nota de construção:** este documento é incrementado item por item, conforme os
+> subgrupos da cesta são validados. Por enquanto contém **Fertilizantes** e
+> **Produtos Fitossanitários da Manga**, e **Fertilizantes, Corretivos e Produtos
+> Fitossanitários da Uva** — os dois últimos ainda com pontos em aberto (ver
+> notas de rodapé). Os demais tópicos serão adicionados nas próximas sessões.
+
+## Introdução
+
+O Vale do Submédio São Francisco é responsável por mais de 90% da manga e da uva
+de mesa exportadas pelo Brasil, sendo a fruticultura irrigada o principal motor
+econômico da região. Nos últimos anos, o aumento da concorrência internacional,
+o crescimento da área plantada e a elevação dos custos de produção têm reduzido
+as margens de rentabilidade dos produtores.
+
+Apesar dessa realidade, **não existe hoje um indicador sistemático e periódico**
+que mensure a evolução dos custos de produção de mangas e uvas no Vale. Há dados
+de preço, área, emprego e produtividade, mas não há uma medida recorrente do
+quanto os custos crescem a cada ano — informação essencial para comparar a
+evolução dos custos com a dos preços pagos por quilo de fruta e, assim, subsidiar
+decisões de investimento.
+
+Este projeto constrói dois números-índice mensais:
+
+- **ICP-M** — Índice de Custo de Produção de Manga
+- **ICP-U** — Índice de Custo de Produção de Uva
+
+O projeto é vinculado também à FACAPE (Edital de Iniciação Científica FACAPE nº 13/2026,
+GEPET — Grupo de Pesquisa em Economia Aplicada, Território e Desenvolvimento) e
+tem como produto final um painel público, atualizado mensalmente, com a evolução
+dos custos, a decomposição por tópico, o custo por hectare e por quilo, e a
+comparação com os preços recebidos pelos produtores.
+
+## Metodologia
+
+### Método: índice de Laspeyres de preços
+
+A construção dos índices adota o **índice de Laspeyres**, que mantém fixas as
+quantidades de um período-base e permite isolar a variação de preços. A escolha
+se justifica por três razões: (a) mede a variação pura de preços, que é o
+fenômeno de interesse; (b) exige coletar apenas preços mês a mês, o que é viável
+em levantamento de campo; (c) é a mesma lógica adotada em índices consagrados no
+Brasil — IPCA e INPC (IBGE), índices gerais de preços da FGV.
+
+Manga e uva têm composição de custo muito diferente, por isso são calculados
+**dois índices separados**, nunca um agregado único.
+
+### Três regimes de atualização de preço
+
+| Regime | Natureza | Como atualiza | Exemplos |
+|---|---|---|---|
+| **A** | preço de mercado observável | coleta mensal em revenda | fertilizantes, corretivos, fitossanitários |
+| **B** | institucional / por evento | muda em degraus (reajuste) | diária/convenção, água, energia, taxas, hora-máquina, arrendamento |
+| **C** | calculado, não coletado | fórmula sobre estoque de capital e juros | depreciação, juros de custeio, remuneração de capital e terra |
+
+Como os regimes B e C dominam o peso da cesta, o índice **total** tende a variar
+pouco mês a mês. Por isso é essencial a decomposição por tópico e a publicação de
+um **subíndice de insumos** (regime A) como termômetro de curto prazo.
+
+### Coeficientes técnicos
+
+As quantidades por hectare ($q_{i0}$) são fixas — é o que caracteriza o índice de
+Laspeyres —, mas revisadas **semestralmente** pelos painéis de especialistas, para
+acompanhar a evolução tecnológica sem quebrar a série. O coeficiente técnico anual
+de cada item é o produto do número de aplicações pela quantidade aplicada por vez:
+
+$$q_{i0} = \text{N° Aplicações}_i \times \text{Qtd/aplicação}_i$$
+
+### Fórmulas
+
+Índice de Laspeyres de custo (por cultura), mês $t$, base $0$:
+
+$$ICP_t = \frac{\sum_i p_{it} \cdot q_{i0}}{\sum_i p_{i0} \cdot q_{i0}} \times 100$$
+
+Índice por tópico $g$ (fertilizantes, fitossanitários, ...):
+
+$$ICP_{g,t} = \frac{\sum_{i \in g} p_{it} \cdot q_{i0}}{\sum_{i \in g} p_{i0} \cdot q_{i0}} \times 100$$
+
+Custo absoluto por hectare (R\$/ha):
+
+$$C_t = \sum_i p_{it} \cdot q_i$$
+
+Custo médio por quilo de fruta ($Y$ = produtividade de referência, kg/ha):
+
+$$CMe_t = \frac{C_t}{Y}$$
+
+Variação mensal:
+
+$$\Delta_t = \left(\frac{ICP_t}{ICP_{t-1}} - 1\right) \times 100$$
+
+Variação acumulada em 12 meses:
+
+$$\Delta_{12} = \left(\frac{ICP_t}{ICP_{t-12}} - 1\right) \times 100$$
+
+Razão custo-preço ($P_t$ = preço médio por quilo recebido pelo produtor):
+
+$$R_t = \frac{CMe_t}{P_t}$$
+
+Valores de $R_t$ próximos ou superiores a 1 indicam estreitamento ou eliminação
+da margem do produtor, sinalizando situações de alerta.
+
+**Definições:** $p_{it}$ = preço do item $i$ no mês $t$; $p_{i0}$ = preço no
+período-base; $q_{i0}$ = coeficiente técnico do item $i$ (quantidade/ha), fixo,
+revisado semestralmente. O período-base é o primeiro mês completo de coleta
+(índice = 100), a partir do qual a série é encadeada.
+
+## Resultados
+
+### Manga — Fertilizantes (regime A)
+
+Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
+Revendas de produtos, Petrolina/PE-Juazeiro/BA.
+
+| Item | p₀ Jul/2024 | p Ago/2026 | Δ% preço | R\$/ha Jul/2024 | R\$/ha Ago/2026 |
+|---|---:|---:|---:|---:|---:|
+| MAP (granulado) | 3,20 | 6,16 | +92,5% | 266,88 | 513,74 |
+| Cloreto de Potássio (via solo) | 2,80 | 3,00 | +7,1% | 336,00 | 360,00 |
+| Cloreto de Potássio (via foliar) | 2,80 | 3,00 | +7,1% | 67,20 | 72,00 |
+| Sulfato de Magnésio (solo) | 1,60 | 2,92 | +82,5% | 355,84 | 649,41 |
+| Nitrato de Cálcio (foliar) | 2,72 | 2,68 | −1,5% | 204,00 | 201,00 |
+| Nitrato de Cálcio (solo) | 2,72 | 2,68 | −1,5% | 907,39 | 894,05 |
+| FTE BR12 | 4,40 | 4,60 | +4,5% | 489,28 | 511,52 |
+| Nitrato de Potássio (foliar) | 7,60 | 7,20 | −5,3% | 364,80 | 345,60 |
+| Amiorgam | 2,60 | 4,12 | +58,5% | 433,68 | 687,22 |
+| Sulfato de Amônia | 2,70 | 2,64 | −2,2% | 450,36 | 440,35 |
+| Ribumin | 1,825 | 2,35 | +28,8% | 1.014,70 | 1.306,60 |
+| Ácido bórico | 8,00 | 10,00 | +25,0% | 66,72 | 83,40 |
+| Sulfato de zinco | 5,60 | 6,60 | +17,9% | 155,68 | 183,48 |
+| Primaz | 1,64 | 1,68 | +2,4% | 547,10 | 560,45 |
+| PBZ (CULTAR) | 58,00 | 45,50 | −21,6% | 1.289,92 | 1.011,92 |
+| **SUBTOTAL** | | | | **6.949,56** | **7.820,74** |
+
+Variação do subgrupo Fertilizantes (Manga), 2024 → agosto/2026: **+12,5%**. Dos
+15 itens, 11 subiram de preço; os 4 que caíram (Nitrato de Cálcio, Nitrato de
+Potássio, Sulfato de Amônia, PBZ/CULTAR) não tiveram peso suficiente para
+reverter a alta do subgrupo.
+
+Dois itens ficaram **sem cotação** em agosto/2026 e estão fora do subtotal acima,
+pendentes de coleta: Kaiso 250 (em falta na revenda) e Rival (produto descontinuado
+pelo fabricante).
+
+### Manga — Produtos Fitossanitários (regime A)
+
+Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
+Revendas de produtos, Petrolina/PE-Juazeiro/BA.
+
+| Item | p₀ Jul/2024 | p Ago/2026 | Δ% preço | R\$/ha Jul/2024 | R\$/ha Ago/2026 |
+|---|---:|---:|---:|---:|---:|
+| Kaiso Max[^kaiso-note] | 185,00 | 108,00 | −41,6% | 74,00 | 43,20 |
+| Abamex | 52,00 | 93,00 | +78,8% | 83,20 | 148,80 |
+| Decis | 99,00 | 80,00 | −19,2% | 79,20 | 64,00 |
+| Conect | 75,00 | 52,00 | −30,7% | 120,00 | 83,20 |
+| Curyom | 152,20 | 125,00 | −17,9% | 121,76 | 100,00 |
+| Politrym | 73,00 | 50,00 | −31,5% | 29,20 | 20,00 |
+| Succes[^succes-note] | 68,00 | 70,00 | +2,9% | 40,80 | 42,00 |
+| Score | 98,50 | 86,00 | −12,7% | 78,80 | 68,80 |
+| Amistar top | 229,00 | 210,00 | −8,3% | 73,28 | 67,20 |
+| Amistar WG | 229,00 | 354,00 | +54,6% | 91,60 | 141,60 |
+| Caulin[^caulin-note] | 22,00 | 25,00 | +13,6% | 88,00 | 100,00 |
+| Tenaz | 130,00 | 75,00 | −42,3% | 156,00 | 90,00 |
+| BigRed | 168,00 | 165,00 | −1,8% | 268,80 | 264,00 |
+| Nativo | 110,00 | 94,00 | −14,5% | 176,00 | 150,40 |
+| Kumulus | 32,00 | 20,20 | −36,9% | 96,00 | 60,60 |
+| Adesil | 40,00 | 28,00 | −30,0% | 112,00 | 78,40 |
+| Glifosato | 25,00 | 32,50 | +30,0% | 150,00 | 195,00 |
+| Ajipower | 23,00 | 20,00 | −13,0% | 64,40 | 56,00 |
+| **SUBTOTAL** | | | | **1.903,04** | **1.773,20** |
+
+[^kaiso-note]: Kaiso 250 foi descontinuado pelo fabricante e substituído por
+    Kaiso Max a partir de 08/2026. Preço cotado: R\$540,00 a embalagem de 5 L =
+    R\$108,00/L. O p₀ Jul/2024 (R\$185,00/L) é mantido como referência histórica
+    do produto anterior — a variação de −41,6% reflete também a troca de produto,
+    não apenas movimento de preço do mesmo item.
+
+[^succes-note]: Preço-base (Jul/2024) corrigido de R\$680,00 para R\$68,00/L em
+    09/2026 — o valor original do painel se referia a uma embalagem de 10 L, não
+    a 1 L.
+
+[^caulin-note]: Unidade corrigida em 09/2026: a cotação é por embalagem de
+    **10 kg** (saco), não por kg avulso. R\$22,00/saco em Jul/2024 e R\$25,00/saco
+    em agosto/2026 (não R\$0,88/kg, valor inicial mal interpretado).
+
+Variação do subgrupo Fitossanitários (Manga), Jul/2024 → agosto/2026: **−6,8%**.
+Treze dos dezoito itens cotados caíram de preço.
+
+Um item foi **excluído da cesta** por decisão do painel: Rival (produto
+descontinuado pelo fabricante, sem substituto definido).
+
+### Uva — Fertilizantes (regime A)
+
+Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
+Revendas de produtos, Petrolina/PE-Juazeiro/BA.
+
+| Item | p₀ Jul/2024 | p Ago/2026 | Δ% preço | R\$/ha Jul/2024 | R\$/ha Ago/2026 |
+|---|---:|---:|---:|---:|---:|
+| Uréia | 3,00 | 3,44 | +14,7% | 300,00 | 344,00 |
+| Cloreto de Potássio | 2,681 | 3,00 | +11,9% | 1.356,59 | 1.518,00 |
+| MAP | 7,14 | 11,92 | +66,9% | 1.520,82 | 2.538,96 |
+| Nitrato de Cálcio | 2,56 | 2,66 | +3,9% | 1.809,92 | 1.880,62 |
+| Sulfato de Potássio | 5,40 | 5,48 | +1,5% | 2.824,20 | 2.866,04 |
+| Óxido de Magnésio | 1,52 | 2,40 | +57,9% | 396,72 | 626,40 |
+| Sulfato de Magnésio | 1,90 | 2,92 | +53,7% | 1.343,30 | 2.064,44 |
+| Cloreto de Cálcio | 2,33 | 2,52 | +8,2% | 223,68 | 241,92 |
+| Amiorgan | 2,64 | 4,12 | +56,1% | 528,00 | 824,00 |
+| MKP | 10,791 | 12,48 | +15,7% | 183,45 | 212,16 |
+| Fixaflor[^fixaflor-note] | 38,00 | 120,00 | +215,8% | 266,00 | 840,00 |
+| Amino Plus | 14,50 | 20,60 | +42,1% | 667,00 | 947,60 |
+| Ajifol Boro | 15,00 | 21,90 | +46,0% | 180,00 | 262,80 |
+| Cobre Quelatizado | 270,00 | 327,00 | +21,1% | 1.080,00 | 1.308,00 |
+| Fosfito de potássio[^fosfito-note] | 17,50 | 84,40 | +382,3% | 350,00 | 1.688,00 |
+| Crop Set | 132,60 | 170,00 | +28,2% | 1.326,00 | 1.700,00 |
+| FisioGrow | 96,60 | 110,00 | +13,9% | 676,20 | 770,00 |
+| Leonardita | 90,00 | 88,00 | −2,2% | 108,00 | 105,60 |
+| Ajifol Calcio | 16,50 | 21,20 | +28,5% | 82,50 | 106,00 |
+| Cálcio Marinho (Algen) | 1,60 | 1,96 | +22,5% | 192,00 | 235,20 |
+| **SUBTOTAL** | | | | **15.414,37** | **21.079,74** |
+
+[^fixaflor-note]: Alta de 215,8% (R\$38,00 → R\$120,00/L) — bem acima do padrão do
+    grupo, vale confirmar produto/formulação e unidade cotados antes de aceitar
+    como definitivo.
+
+[^fosfito-note]: Alta de 382,3% (R\$17,50 → R\$84,40/L) — a maior variação do
+    subgrupo, destoa até dos outros itens que subiram; recomendo checar se a
+    cotação é do mesmo produto/concentração do painel 2024.
+
+Variação do subgrupo Fertilizantes (Uva), Jul/2024 → agosto/2026: **+36,8%** —
+bem mais alta que a da manga (+12,5%). Vinte dos vinte itens cotados subiram de
+preço; nenhum caiu, exceto Leonardita (−2,2%). Mesmo excluindo os dois itens
+sinalizados acima (Fixaflor e Fosfito de potássio) como possível erro, o
+subgrupo ainda ficaria positivo, então a alta não depende só desses dois pontos.
+
+Três itens ficaram **sem cotação** em agosto/2026 e estão fora do subtotal acima,
+pendentes de coleta: Esterco, BVL Estrutural (irraizante) e Crop Zinco.
+
+### Uva — Corretivos (regime A)
+
+Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
+Revendas de produtos, Petrolina/PE-Juazeiro/BA.
+
+| Item | p₀ Jul/2024 | p Ago/2026 | Δ% preço | R\$/ha Jul/2024 | R\$/ha Ago/2026 |
+|---|---:|---:|---:|---:|---:|
+| Gesso[^gesso-note] | 850,00 | 380,00 | −55,3% | 2.550,00 | 1.140,00 |
+| **SUBTOTAL** | | | | **2.550,00** | **1.140,00** |
+
+[^gesso-note]: Preço-base Jul/2024 (R\$850,00/ton) sob suspeita de erro, mas
+    mantido sem alteração até confirmação — a queda de −55,3% deve ser lida com
+    essa ressalva.
+
+### Uva — Produtos Fitossanitários (regime A)
+
+Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
+Revendas de produtos, Petrolina/PE-Juazeiro/BA.
+
+| Item | p₀ Jul/2024 | p Ago/2026 | Δ% preço | R\$/ha Jul/2024 | R\$/ha Ago/2026 |
+|---|---:|---:|---:|---:|---:|
+| Alto 100 | 108,00 | 103,00 | −4,6% | 86,40 | 82,40 |
+| Score | 95,60 | 86,00 | −10,0% | 38,24 | 34,40 |
+| Miravis Duo | 200,00 | 278,00 | +39,0% | 120,00 | 166,80 |
+| Kocide | 86,00 | 100,00 | +16,3% | 516,00 | 600,00 |
+| Zoverc | 700,00 | 570,00 | −18,6% | 2.240,00 | 1.824,00 |
+| Forum | 285,00 | 250,00 | −12,3% | 513,00 | 450,00 |
+| Nativo | 87,00 | 94,00 | +8,0% | 261,00 | 282,00 |
+| Amistar WG | 280,00 | 354,00 | +26,4% | 134,40 | 169,92 |
+| Ranman | 600,00 | 684,00 | +14,0% | 180,00 | 205,20 |
+| Ridomil | 130,00 | 145,00 | +11,5% | 650,00 | 725,00 |
+| Kumulus DF | 13,10 | 20,20 | +54,2% | 209,60 | 323,20 |
+| Revus | 300,00 | 345,00 | +15,0% | 600,00 | 690,00 |
+| Cercobin | 71,00 | 66,00 | −7,0% | 85,20 | 79,20 |
+| Abamex[^abamex-uva-note] | 21,10 | 93,00 | +340,8% | 42,20 | 186,00 |
+| Talstar | 87,00 | 58,00 | −33,3% | 87,00 | 58,00 |
+| Borneo[^borneo-uva-note] | 150,00 | 412,00 | +174,7% | 225,00 | 309,00 |
+| Provado | 73,00 | 58,00 | −20,5% | 219,00 | 174,00 |
+| Decis | 180,00 | 80,00 | −55,6% | 360,00 | 160,00 |
+| Delegate | 2.300,00 | 2.000,00 | −13,0% | 1.104,00 | 960,00 |
+| Actara | 215,00 | 211,00 | −1,9% | 584,80 | 573,92 |
+| Reglone[^reglone-uva-note] | 160,00 | 28,75 | −82,0% | 1.600,00 | 57,50 |
+| Silwet L77 | 140,00 | 130,00 | −7,1% | 1.827,00 | 1.696,50 |
+| Ethrel 720[^ethrel-uva-note] | 190,00 | 725,00 | +281,6% | 190,00 | 725,00 |
+| Cianamida Hidrogenada (Dormex) | 165,00 | 145,00 | −12,1% | 1.155,00 | 1.015,00 |
+| Progibb[^progibb-uva-note] | 5.000,00 | 5.000,00 | 0,0% | 560,00 | 560,00 |
+| Cera trap | 37,00 | 49,30 | +33,2% | 74,00 | 98,60 |
+| Select | 46,00 | 52,00 | +13,0% | 230,00 | 260,00 |
+| Dual Gold | 69,00 | 45,00 | −34,8% | 276,00 | 180,00 |
+| **SUBTOTAL** | | | | **14.167,84** | **12.645,64** |
+
+[^abamex-uva-note]: Alta de +340,8% sob suspeita: o mesmo produto na cesta da
+    manga tem p₀ Jul/2024 = R\$52,00/L (não R\$21,10) e p Ago/2026 = R\$93,00 —
+    idêntico ao preço de agosto da uva. O preço-base 2024 da uva provavelmente
+    está errado; mantido sem alteração até confirmação.
+
+[^borneo-uva-note]: Alta de +174,7% ainda não confirmada.
+
+[^reglone-uva-note]: Queda de −82,0% ainda não confirmada — padrão semelhante ao
+    caso do Succes na manga (possível preço de embalagem grande dividido
+    incorretamente).
+
+[^ethrel-uva-note]: Alta de +281,6% ainda não confirmada.
+
+[^progibb-uva-note]: Preço idêntico em Jul/2024 e Ago/2026 (R\$5.000,00) — pode
+    ser repetição do valor do painel por falta de cotação real em agosto.
+    Mantido até confirmação.
+
+Variação do subgrupo Fitossanitários (Uva), Jul/2024 → agosto/2026: **−10,7%**.
+Vários itens (assinalados acima) têm variações grandes demais para aceitar sem
+confirmação — a leitura do −10,7% deve ser provisória.
+
+Dois itens ficaram **sem cotação** em agosto/2026 e estão fora do subtotal acima,
+pendentes de coleta: Karate Zeon e Serenade.
+
+# INFORMAÇÕES E APOIO
+
+<br>
+
+<center>![](logo_manga.png){width="12.5cm"}</center>
+
+<br>
+
+<center>João Ricardo F. de Lima</center>
+
+<center>Email Coordenador: joao.ricardo\@embrapa.br</center>
+
+<br>
+
+<center><https://www.embrapa.br/web/semiarido/observatorio-da-manga></center>
+
+<center><https://www.embrapa.br/web/semiarido/observatorio-da-uva></center>
+
+<br>
+
+<center>Telefones:</center>
+
+<center>87-3866-3667</center>
+
+<center>87-99961-5799</center>
+
+<br>
+
+<center>![](apoio4.png){width="10.5cm"}</center>
+
+<br>
+
