@@ -5,8 +5,6 @@ author: "João Ricardo F. de Lima"
 date: "today"
 editor: source
 lang: pt
-language:
-  toc-title-document: '<a href="https://observatoriosdemercado.github.io/manga/" target="_blank"><img src="logo_embrapa.jpg" alt="Logotipo Embrapa" width="150"></a>'
 format:
   html:
     toc: true
@@ -32,9 +30,13 @@ execute:
 > **Nota de construção:** este documento é incrementado item por item, conforme os
 > subgrupos da cesta são validados. Por enquanto contém **Fertilizantes** e
 > **Produtos Fitossanitários da Manga**, e **Fertilizantes, Corretivos e Produtos
-> Fitossanitários da Uva**, já com três meses de coleta (agosto, setembro e outubro/2026)
+> Fitossanitários da Uva**, já com quatro meses de coleta (agosto a novembro/2026, este último ainda provisório na uva)
 > — alguns itens ainda com pontos em aberto (ver notas de rodapé). Os demais
 > tópicos serão adicionados nas próximas sessões.
+
+> **Nota de revisão (19/12/2026):** corrigida a unidade do **Caulim** (manga), cotado por **saco de 25 kg** em todos os períodos. A versão publicada em 19/11/2026 convertia, por engano, os preços de setembro e outubro para uma base de 10 kg. Com a correção, mudam apenas os números da manga em **setembro** e **outubro** (Fitossanitários, subíndice de insumos, ICP-M geral e custo por hectare). Agosto (base da série) e a uva não se alteram.
+
+> **Resultado provisório de novembro/2026 (19/12/2026):** a coleta da manga está completa. Na uva, cinco itens ainda não tiveram cotação em novembro e entram com o **preço de outubro**: BVL Estrutural, CeraTrap, Tutor, Zorvec e Forum; o Esterco também foi mantido em R\$230,00/m³, por decisão da coordenação. As cotações pendentes serão obtidas em **21/12/2026**, e os números da uva de novembro serão então atualizados. Continuam a confirmar a alta do Sulfato de Amônia (manga, +15%) e a do Ridomil (uva, +21%). Na uva, o **Silwet L77** foi substituído pelo **Silwet 806**, único superespalhante organossilicone encontrado no comércio local (ver nota de rodapé).
 
 ## Introdução
 
@@ -146,7 +148,7 @@ $$q_{i0} = \text{N° Aplicações}_i \times \text{Qtd/aplicação}_i$$
 
 ### Tratamento de cotações múltiplas e de embalagens
 
-A partir de **outubro/2026**, quando o coletor obtém mais de uma cotação para o mesmo item (lojas ou embalagens diferentes), o preço registrado é a **média simples** das cotações, todas convertidas antes para a unidade de cotação do catálogo (R\$/L, R\$/kg ou R\$ por 10 kg). Uma cotação que destoa claramente das demais pode ser descartada por decisão da coordenação, com registro na planilha de coleta (foi o caso de uma embalagem de 5 L do Zorvec). Como o preço por litro costuma variar com o tamanho da embalagem, médias que misturam embalagens são sinalizadas nas notas de rodapé.
+A partir de **outubro/2026**, quando o coletor obtém mais de uma cotação para o mesmo item (lojas ou embalagens diferentes), o preço registrado é a **média simples** das cotações, todas convertidas antes para a unidade de cotação do catálogo (R\$/L, R\$/kg ou R\$ por saco de 25 kg, no caso do Caulim). Uma cotação que destoa claramente das demais pode ser descartada por decisão da coordenação, com registro na planilha de coleta (foi o caso de uma embalagem de 5 L do Zorvec). Como o preço por litro costuma variar com o tamanho da embalagem, médias que misturam embalagens são sinalizadas nas notas de rodapé. Quando um item não é cotado no mês, mantém-se provisoriamente o preço do mês anterior, com sinalização, até a obtenção da nova cotação (caso de seis itens da uva em novembro/2026).
 
 ### Fórmulas
 
@@ -191,28 +193,28 @@ revisado semestralmente. O período-base é o primeiro mês completo de coleta
 ### Índice geral — ICP-M e ICP-U
 
 Primeiro ponto real da série: período-base **agosto/2026 = 100**, com
-setembro/2026 como primeira variação mensal observada e outubro/2026 como a segunda. Diferente do subíndice
+setembro/2026 como primeira variação mensal observada, outubro/2026 como a segunda e novembro/2026 (provisório na uva) como a terceira. Diferente do subíndice
 da seção seguinte, este já é o **índice completo**: combina os tópicos de
 coleta mensal (regime A — fertilizantes, corretivos, fitossanitários) com os
 de regime B/C (Irrigação, Mão de obra, Colheita e Pós-colheita, Gastos Gerais,
 Custos calculados), que ainda não têm coleta mensal própria e por isso entram
-com o valor do painel repetido em agosto, setembro e outubro (sem reajuste observado
+com o valor do painel repetido de agosto a novembro (sem reajuste observado
 até agora) — é exatamente assim que o índice deve tratá-los: preço só muda
 quando há evento de reajuste.
 
 **Decomposição por tópico (índice, Ago/2026 = 100):**
 
-| Tópico | Regime | ICP-M Ago | ICP-M Set | ICP-M Out | ICP-U Ago | ICP-U Set | ICP-U Out |
-|---|:--:|---:|---:|---:|---:|---:|---:|
-| Fertilizantes | A | 100,0 | 99,8 | 100,4 | 100,0 | 101,6 | 129,4 |
-| Produtos Fitossanitários | A | 100,0 | 98,3 | 96,0 | 100,0 | 104,8 | 104,2 |
-| Corretivos | A | — | — | — | 100,0 | 94,7 | 94,7 |
-| Irrigação | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| Mão de obra (operações) | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| Colheita e Pós-colheita | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| Gastos Gerais | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| Custos calculados | C | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| **ICP-M / ICP-U (geral)** | | **100,0** | **99,9** | **99,9** | **100,0** | **100,5** | **104,2** |
+| Tópico | Regime | ICP-M Ago | ICP-M Set | ICP-M Out | ICP-M Nov | ICP-U Ago | ICP-U Set | ICP-U Out | ICP-U Nov (prov.) |
+|---|:--:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fertilizantes | A | 100,0 | 99,8 | 100,4 | 103,4 | 100,0 | 101,6 | 129,4 | 130,0 |
+| Produtos Fitossanitários | A | 100,0 | 101,3 | 99,2 | 98,5 | 100,0 | 104,8 | 104,2 | 104,6 |
+| Corretivos | A | — | — | — | — | 100,0 | 94,7 | 94,7 | 105,3 |
+| Irrigação | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| Mão de obra (operações) | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| Colheita e Pós-colheita | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| Gastos Gerais | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| Custos calculados | C | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| **ICP-M / ICP-U (geral)** | | **100,0** | **100,0** | **100,0** | **100,5** | **100,0** | **100,5** | **104,2** | **104,4** |
 
 **Custo absoluto por hectare (C_t) e custo médio por quilo (CMe_t):**
 
@@ -225,27 +227,32 @@ painel.
 | | Manga (Y = 30.000 kg/ha) | Uva (Y = 35.000 kg/ha) |
 |---|---:|---:|
 | C_t Ago/2026 (R\$/ha) | 44.238,27 | 192.289,59 |
-| C_t Set/2026 (R\$/ha) | 44.194,40 | 193.235,83 |
-| C_t Out/2026 (R\$/ha) | 44.199,87 | 200.406,36 |
+| C_t Set/2026 (R\$/ha) | 44.247,21 | 193.235,83 |
+| C_t Out/2026 (R\$/ha) | 44.256,27 | 200.406,36 |
+| C_t Nov/2026 (R\$/ha) | 44.479,16 | 200.726,99 (prov.) |
 | CMe_t Ago/2026 (R\$/kg) | 1,4746 | 5,4940 |
-| CMe_t Set/2026 (R\$/kg) | 1,4731 | 5,5210 |
-| CMe_t Out/2026 (R\$/kg) | 1,4733 | 5,7259 |
-| Δ mensal do ICP geral (Set) | −0,10% | +0,49% |
-| Δ mensal do ICP geral (Out) | +0,01% | +3,71% |
+| CMe_t Set/2026 (R\$/kg) | 1,4749 | 5,5210 |
+| CMe_t Out/2026 (R\$/kg) | 1,4752 | 5,7259 |
+| CMe_t Nov/2026 (R\$/kg) | 1,4826 | 5,7351 (prov.) |
+| Δ mensal do ICP geral (Set) | +0,02% | +0,49% |
+| Δ mensal do ICP geral (Out) | +0,02% | +3,71% |
+| Δ mensal do ICP geral (Nov) | +0,50% | +0,16% (prov.) |
 
 Exatamente como a metodologia previa: como Irrigação, Mão de obra, Colheita e
 Custos calculados (regimes B e C) pesam mais que os insumos de regime A na
 cesta total, o **índice geral varia muito pouco mês a mês** mesmo com
 Fitossanitários da uva subindo quase 5%. A manga ficou praticamente estável
-(−0,10%) e a uva subiu 0,49% — isso reforça por que o subíndice de insumos
+(+0,02%) e a uva subiu 0,49% — isso reforça por que o subíndice de insumos
 (seção seguinte) é o indicador mais sensível pra acompanhamento de curto prazo.
 
-**Outubro/2026.** O ICP-M ficou praticamente estável (+0,01% no mês; 99,9), com Fertilizantes em leve alta e Fitossanitários em queda. O ICP-U subiu **3,71%** (104,2), movimento concentrado em um único item: o **Esterco**, cotado a R\$230,00/m³ contra R\$100,00 em setembro (+130%). Com coeficiente de 50 m³/ha, o item acrescenta R\$6.500,00/ha ao custo e responde por cerca de 3,4 p.p. da variação do mês — sem essa mudança, o ICP-U de outubro teria variado +0,35%. O preço foi confirmado pela coordenação do projeto e mantido no cálculo.
+**Outubro/2026.** O ICP-M ficou praticamente estável (+0,02% no mês; 100,0), com Fertilizantes em leve alta e Fitossanitários em queda. O ICP-U subiu **3,71%** (104,2), movimento concentrado em um único item: o **Esterco**, cotado a R\$230,00/m³ contra R\$100,00 em setembro (+130%). Com coeficiente de 50 m³/ha, o item acrescenta R\$6.500,00/ha ao custo e responde por cerca de 3,4 p.p. da variação do mês — sem essa mudança, o ICP-U de outubro teria variado +0,35%. O preço foi confirmado pela coordenação do projeto e mantido no cálculo.
+
+**Novembro/2026 (provisório na uva).** O ICP-M foi de 100,0 para **100,5** (+0,50% no mês), com Fertilizantes +3,0% e Fitossanitários −0,7%. O ICP-U foi de 104,2 para **104,4** (+0,16% no mês, provisório), com Fertilizantes +0,5%, Corretivos +11,1% e Fitossanitários +0,3%. Os seis itens da uva mantidos com o preço de outubro somam R\$14.918,31/ha (31,2% do subtotal de insumos da uva em novembro); a variação deles ainda é desconhecida e será incorporada quando as cotações de 21/12/2026 forem obtidas.
 
 **Ainda não calculáveis com os dados atuais:**
 
 - **Variação acumulada em 12 meses (Δ₁₂)**: precisa de 12 pontos mensais da
-  série; temos só 3 (Ago, Set e Out/2026). Fica disponível a partir de agosto/2027.
+  série; temos só 4 (Ago a Nov/2026). Fica disponível a partir de agosto/2027.
 - **Razão custo-preço (R_t = CMe_t / P_t)**: falta integrar P_t, o preço médio
   por quilo recebido pelo produtor (fonte: boletins semanais de preço, já
   existentes em outras pastas do projeto, mas ainda não conectados a este
@@ -260,50 +267,56 @@ pelos tópicos de regime B/C.
 
 **ICP-M (Manga):**
 
-| Tópico | Ago/2026 | Set/2026 | Out/2026 | Δ Ago→Set | Δ Set→Out |
-|---|---:|---:|---:|---:|---:|
-| Fertilizantes | 100,0 | 99,8 | 100,4 | −0,2% | +0,6% |
-| Produtos Fitossanitários | 100,0 | 98,3 | 96,0 | −1,7% | −2,3% |
-| **ICP-M (insumos)** | **100,0** | **99,5** | **99,6** | **−0,5%** | **+0,1%** |
+| Tópico | Ago/2026 | Set/2026 | Out/2026 | Nov/2026 | Δ Ago→Set | Δ Set→Out | Δ Out→Nov |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Fertilizantes | 100,0 | 99,8 | 100,4 | 103,4 | −0,2% | +0,6% | +3,0% |
+| Produtos Fitossanitários | 100,0 | 101,3 | 99,2 | 98,5 | +1,3% | −2,1% | −0,7% |
+| **ICP-M (insumos)** | **100,0** | **100,1** | **100,2** | **102,5** | **+0,1%** | **+0,1%** | **+2,3%** |
 
 **ICP-U (Uva):**
 
-| Tópico | Ago/2026 | Set/2026 | Out/2026 | Δ Ago→Set | Δ Set→Out |
-|---|---:|---:|---:|---:|---:|
-| Corretivos | 100,0 | 94,7 | 94,7 | −5,3% | +0,0% |
-| Fertilizantes | 100,0 | 101,6 | 129,4 | +1,6% | +27,4% |
-| Produtos Fitossanitários | 100,0 | 104,8 | 104,2 | +4,8% | −0,5% |
-| **ICP-U (insumos)** | **100,0** | **102,4** | **120,6** | **+2,4%** | **+17,8%** |
+| Tópico | Ago/2026 | Set/2026 | Out/2026 | Nov/2026 (prov.) | Δ Ago→Set | Δ Set→Out | Δ Out→Nov |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Corretivos | 100,0 | 94,7 | 94,7 | 105,3 | −5,3% | +0,0% | +11,1% |
+| Fertilizantes | 100,0 | 101,6 | 129,4 | 130,0 | +1,6% | +27,4% | +0,5% |
+| Produtos Fitossanitários | 100,0 | 104,8 | 104,2 | 104,6 | +4,8% | −0,5% | +0,3% |
+| **ICP-U (insumos)** | **100,0** | **102,4** | **120,6** | **121,4** | **+2,4%** | **+17,8%** | **+0,7%** |
 
 O custo de insumos da manga ficou praticamente estável entre agosto e setembro
-(−0,5%), enquanto o da uva subiu 2,4% no mesmo período, puxado principalmente
+(+0,1%), enquanto o da uva subiu 2,4% no mesmo período, puxado principalmente
 por Produtos Fitossanitários (+4,8%).
 
-Em **outubro**, o subíndice de insumos da manga variou +0,1% (Fertilizantes +0,6%; Fitossanitários −2,3%), enquanto o da uva subiu **17,8%**, quase inteiramente pelo Esterco. Sem a variação do Esterco, o subíndice de insumos da uva teria subido cerca de +1,7% no mês, e Fertilizantes da uva, +2,8%. Os detalhes item a item de cada tópico estão nas seções seguintes.
+Em **outubro**, o subíndice de insumos da manga variou +0,1% (Fertilizantes +0,6%; Fitossanitários −2,1%), enquanto o da uva subiu **17,8%**, quase inteiramente pelo Esterco. Sem a variação do Esterco, o subíndice de insumos da uva teria subido cerca de +1,7% no mês, e Fertilizantes da uva, +2,8%. Os detalhes item a item de cada tópico estão nas seções seguintes.
+
+Em **novembro**, o subíndice de insumos da manga variou +2,3% e o da uva, +0,7% (provisório, com seis itens mantidos de outubro).
 
 ### Manga — Fertilizantes (regime A)
 
 Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
 Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
-| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| MAP (granulado) | 3,20 | 6,16 | 5,94 | 6,40 | −3,6% | +7,7% | 266,88 | 513,74 | 495,40 | 533,76 |
-| Cloreto de Potássio (via solo) | 2,80 | 3,00 | 3,00 | 3,00 | +0,0% | +0,0% | 336,00 | 360,00 | 360,00 | 360,00 |
-| Cloreto de Potássio (via foliar) | 2,80 | 3,00 | 3,00 | 3,00 | +0,0% | +0,0% | 67,20 | 72,00 | 72,00 | 72,00 |
-| Sulfato de Magnésio (solo) | 1,60 | 2,92 | 2,92 | 2,88 | +0,0% | −1,4% | 355,84 | 649,41 | 649,41 | 640,51 |
-| Nitrato de Cálcio (foliar) | 2,72 | 2,68 | 2,88 | 2,84 | +7,5% | −1,4% | 204,00 | 201,00 | 216,00 | 213,00 |
-| Nitrato de Cálcio (solo) | 2,72 | 2,68 | 2,88 | 2,84 | +7,5% | −1,4% | 907,39 | 894,05 | 960,77 | 947,43 |
-| FTE BR12 | 4,40 | 4,60 | 4,60 | 4,94 | +0,0% | +7,4% | 489,28 | 511,52 | 511,52 | 549,33 |
-| Nitrato de Potássio (foliar) | 7,60 | 7,20 | 7,20 | 7,52 | +0,0% | +4,4% | 364,80 | 345,60 | 345,60 | 360,96 |
-| Amiorgam | 2,60 | 4,12 | 4,12 | 4,12 | +0,0% | +0,0% | 433,68 | 687,22 | 687,22 | 687,22 |
-| Sulfato de Amônia | 2,70 | 2,64 | 2,56 | 2,60 | −3,0% | +1,6% | 450,36 | 440,35 | 427,01 | 433,68 |
-| Ribumin | 1,825 | 2,35 | 2,37 | 2,40 | +0,9% | +1,3% | 1.014,70 | 1.306,60 | 1.317,72 | 1.334,40 |
-| Ácido bórico | 8,00 | 10,00 | 10,00 | 10,00 | +0,0% | +0,0% | 66,72 | 83,40 | 83,40 | 83,40 |
-| Sulfato de zinco | 5,60 | 6,60 | 6,84 | 6,88 | +3,6% | +0,6% | 155,68 | 183,48 | 190,15 | 191,26 |
-| Primaz | 1,64 | 1,68 | 1,60 | 1,60 | −4,8% | +0,0% | 547,10 | 560,45 | 533,76 | 533,76 |
-| PBZ (CULTAR) | 58,00 | 45,50 | 43,00 | 41,00 | −5,5% | −4,7% | 1.289,92 | 1.011,92 | 956,32 | 911,84 |
-| **SUBTOTAL** |  |  |  |  |  |  | **6.949,56** | **7.820,74** | **7.806,27** | **7.852,55** |
+| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | p Nov/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | Δ% (Out→Nov) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 | R\$/ha Nov/2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| MAP (granulado) | 3,20 | 6,16 | 5,94 | 6,40 | 6,40 | −3,6% | +7,7% | +0,0% | 266,88 | 513,74 | 495,40 | 533,76 | 533,76 |
+| Cloreto de Potássio (via solo)[^kcl-nov] | 2,80 | 3,00 | 3,00 | 3,00 | 3,36 | +0,0% | +0,0% | +12,0% | 336,00 | 360,00 | 360,00 | 360,00 | 403,20 |
+| Cloreto de Potássio (via foliar) | 2,80 | 3,00 | 3,00 | 3,00 | 3,36 | +0,0% | +0,0% | +12,0% | 67,20 | 72,00 | 72,00 | 72,00 | 80,64 |
+| Sulfato de Magnésio (solo) | 1,60 | 2,92 | 2,92 | 2,88 | 2,88 | +0,0% | −1,4% | +0,0% | 355,84 | 649,41 | 649,41 | 640,51 | 640,51 |
+| Nitrato de Cálcio (foliar) | 2,72 | 2,68 | 2,88 | 2,84 | 2,84 | +7,5% | −1,4% | +0,0% | 204,00 | 201,00 | 216,00 | 213,00 | 213,00 |
+| Nitrato de Cálcio (solo) | 2,72 | 2,68 | 2,88 | 2,84 | 2,84 | +7,5% | −1,4% | +0,0% | 907,39 | 894,05 | 960,77 | 947,43 | 947,43 |
+| FTE BR12 | 4,40 | 4,60 | 4,60 | 4,94 | 5,00 | +0,0% | +7,4% | +1,2% | 489,28 | 511,52 | 511,52 | 549,33 | 556,00 |
+| Nitrato de Potássio (foliar) | 7,60 | 7,20 | 7,20 | 7,52 | 7,52 | +0,0% | +4,4% | +0,0% | 364,80 | 345,60 | 345,60 | 360,96 | 360,96 |
+| Amiorgam | 2,60 | 4,12 | 4,12 | 4,12 | 4,12 | +0,0% | +0,0% | +0,0% | 433,68 | 687,22 | 687,22 | 687,22 | 687,22 |
+| Sulfato de Amônia[^sulfamonio-nov] | 2,70 | 2,64 | 2,56 | 2,60 | 3,00 | −3,0% | +1,6% | +15,4% | 450,36 | 440,35 | 427,01 | 433,68 | 500,40 |
+| Ribumin | 1,825 | 2,35 | 2,37 | 2,40 | 2,50 | +0,9% | +1,3% | +4,2% | 1.014,70 | 1.306,60 | 1.317,72 | 1.334,40 | 1.390,00 |
+| Ácido bórico | 8,00 | 10,00 | 10,00 | 10,00 | 10,40 | +0,0% | +0,0% | +4,0% | 66,72 | 83,40 | 83,40 | 83,40 | 86,74 |
+| Sulfato de zinco | 5,60 | 6,60 | 6,84 | 6,88 | 7,12 | +3,6% | +0,6% | +3,5% | 155,68 | 183,48 | 190,15 | 191,26 | 197,94 |
+| Primaz | 1,64 | 1,68 | 1,60 | 1,60 | 1,60 | −4,8% | +0,0% | +0,0% | 547,10 | 560,45 | 533,76 | 533,76 | 533,76 |
+| PBZ (CULTAR) | 58,00 | 45,50 | 43,00 | 41,00 | 43,00 | −5,5% | −4,7% | +4,9% | 1.289,92 | 1.011,92 | 956,32 | 911,84 | 956,32 |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **6.949,56** | **7.820,74** | **7.806,27** | 7.852,55 | **8.087,87** |
+
+[^sulfamonio-nov]: Em novembro/2026 o Sulfato de Amônia foi cotado a R\$3,00/kg, contra R\$2,60 em outubro (+15,4%). **Valor ainda a confirmar** com a coordenação do projeto.
+
+[^kcl-nov]: Em novembro/2026 o Cloreto de Potássio (solo e foliar, mesmo preço) foi cotado a R\$3,36/kg, contra R\$3,00 em outubro (+12,0%). Valor a confirmar.
 
 Variação do subgrupo Fertilizantes (Manga): Jul/2024 → Ago/2026: **+12,5%**; Ago
 → Set/2026: **−0,2%** (praticamente estável — pequenas altas em nitrato de
@@ -312,32 +325,34 @@ itens, nenhum ficou sem cotação em nenhum dos três meses.
 
 **Outubro/2026:** Set → Out: **+0,6%** (R\$7.806,27/ha → R\$7.852,55/ha). Principais altas: MAP (granulado) e FTE BR12; principais quedas: PBZ (CULTAR) e Nitrato de Cálcio (solo). Todos os 15 itens foram cotados em outubro.
 
+**Novembro/2026:** Out → Nov: **+3,0%** (R\$7.852,55/ha → R\$8.087,87/ha). Principais altas: Sulfato de Amônia e Ribumin; principais quedas: —. Variações de preço de 10% ou mais: Cloreto de Potássio (via solo) (+12,0%), Cloreto de Potássio (via foliar) (+12,0%), Sulfato de Amônia (+15,4%). Todos os 15 itens foram cotados em novembro. Os aumentos do Cloreto de Potássio e do Sulfato de Amônia ainda precisam de confirmação (ver notas).
+
 ### Manga — Produtos Fitossanitários (regime A)
 
 Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
 Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
-| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Kaiso Max[^kaiso-note] | 185,00 | 108,00 | 115,00 | 115,00 | +6,5% | +0,0% | 74,00 | 43,20 | 46,00 | 46,00 |
-| Abamex | 52,00 | 93,00 | 96,00 | 96,00 | +3,2% | +0,0% | 83,20 | 148,80 | 153,60 | 153,60 |
-| Decis | 99,00 | 80,00 | 84,00 | 83,81 | +5,0% | −0,2% | 79,20 | 64,00 | 67,20 | 67,05 |
-| Conect | 75,00 | 52,00 | 52,00 | 60,00 | +0,0% | +15,4% | 120,00 | 83,20 | 83,20 | 96,00 |
-| Curyom[^curyom-note] | 152,20 | 125,00 | 128,00 | 75,00 | +2,4% | −41,4% | 121,76 | 100,00 | 102,40 | 60,00 |
-| Politrym | 73,00 | 50,00 | 50,00 | 50,00 | +0,0% | +0,0% | 29,20 | 20,00 | 20,00 | 20,00 |
-| Succes[^succes-note] | 68,00 | 70,00 | 66,00 | 69,00 | −5,7% | +4,5% | 40,80 | 42,00 | 39,60 | 41,40 |
-| Score | 98,50 | 86,00 | 86,00 | 86,00 | +0,0% | +0,0% | 78,80 | 68,80 | 68,80 | 68,80 |
-| Amistar top | 229,00 | 210,00 | 210,00 | 210,00 | +0,0% | +0,0% | 73,28 | 67,20 | 67,20 | 67,20 |
-| Amistar WG | 229,00 | 354,00 | 350,00 | 350,00 | −1,1% | +0,0% | 91,60 | 141,60 | 140,00 | 140,00 |
-| Caulim[^caulim-note] | 22,00 | 25,00 | 8,80 | 9,40 | −64,8% | +6,8% | 88,00 | 100,00 | 35,20 | 37,60 |
-| Tenaz | 130,00 | 75,00 | 87,00 | 77,00 | +16,0% | −11,5% | 156,00 | 90,00 | 104,40 | 92,40 |
-| BigRed | 168,00 | 165,00 | 165,00 | 165,00 | +0,0% | +0,0% | 268,80 | 264,00 | 264,00 | 264,00 |
-| Nativo | 110,00 | 94,00 | 98,00 | 98,00 | +4,3% | +0,0% | 176,00 | 150,40 | 156,80 | 156,80 |
-| Kumulus | 32,00 | 20,20 | 22,00 | 19,98 | +8,9% | −9,2% | 96,00 | 60,60 | 66,00 | 59,94 |
-| Adesil | 40,00 | 28,00 | 28,00 | 29,00 | +0,0% | +3,6% | 112,00 | 78,40 | 78,40 | 81,20 |
-| Glifosato | 25,00 | 32,50 | 32,50 | 32,50 | +0,0% | +0,0% | 150,00 | 195,00 | 195,00 | 195,00 |
-| Ajipower | 23,00 | 20,00 | 20,00 | 20,00 | +0,0% | +0,0% | 64,40 | 56,00 | 56,00 | 56,00 |
-| **SUBTOTAL** |  |  |  |  |  |  | **1.903,04** | **1.773,20** | **1.743,80** | **1.702,99** |
+| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | p Nov/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | Δ% (Out→Nov) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 | R\$/ha Nov/2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Kaiso Max[^kaiso-note] | 185,00 | 108,00 | 115,00 | 115,00 | 115,00 | +6,5% | +0,0% | +0,0% | 74,00 | 43,20 | 46,00 | 46,00 | 46,00 |
+| Abamex | 52,00 | 93,00 | 96,00 | 96,00 | 96,00 | +3,2% | +0,0% | +0,0% | 83,20 | 148,80 | 153,60 | 153,60 | 153,60 |
+| Decis | 99,00 | 80,00 | 84,00 | 83,81 | 81,25 | +5,0% | −0,2% | −3,1% | 79,20 | 64,00 | 67,20 | 67,05 | 65,00 |
+| Conect | 75,00 | 52,00 | 52,00 | 60,00 | 60,00 | +0,0% | +15,4% | +0,0% | 120,00 | 83,20 | 83,20 | 96,00 | 96,00 |
+| Curyom[^curyom-note] | 152,20 | 125,00 | 128,00 | 75,00 | 75,00 | +2,4% | −41,4% | +0,0% | 121,76 | 100,00 | 102,40 | 60,00 | 60,00 |
+| Politrym | 73,00 | 50,00 | 50,00 | 50,00 | 50,00 | +0,0% | +0,0% | +0,0% | 29,20 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Succes[^succes-note] | 68,00 | 70,00 | 66,00 | 69,00 | 65,10 | −5,7% | +4,5% | −5,7% | 40,80 | 42,00 | 39,60 | 41,40 | 39,06 |
+| Score | 98,50 | 86,00 | 86,00 | 86,00 | 86,00 | +0,0% | +0,0% | +0,0% | 78,80 | 68,80 | 68,80 | 68,80 | 68,80 |
+| Amistar top | 229,00 | 210,00 | 210,00 | 210,00 | 210,00 | +0,0% | +0,0% | +0,0% | 73,28 | 67,20 | 67,20 | 67,20 | 67,20 |
+| Amistar WG | 229,00 | 354,00 | 350,00 | 350,00 | 350,00 | −1,1% | +0,0% | +0,0% | 91,60 | 141,60 | 140,00 | 140,00 | 140,00 |
+| Caulim[^caulim-note] | 22,00 | 25,00 | 22,00 | 23,50 | 23,20 | −12,0% | +6,8% | −1,3% | 88,00 | 100,00 | 88,00 | 94,00 | 92,80 |
+| Tenaz | 130,00 | 75,00 | 87,00 | 77,00 | 77,00 | +16,0% | −11,5% | +0,0% | 156,00 | 90,00 | 104,40 | 92,40 | 92,40 |
+| BigRed | 168,00 | 165,00 | 165,00 | 165,00 | 165,00 | +0,0% | +0,0% | +0,0% | 268,80 | 264,00 | 264,00 | 264,00 | 264,00 |
+| Nativo | 110,00 | 94,00 | 98,00 | 98,00 | 98,00 | +4,3% | +0,0% | +0,0% | 176,00 | 150,40 | 156,80 | 156,80 | 156,80 |
+| Kumulus | 32,00 | 20,20 | 22,00 | 19,98 | 17,70 | +8,9% | −9,2% | −11,4% | 96,00 | 60,60 | 66,00 | 59,94 | 53,10 |
+| Adesil | 40,00 | 28,00 | 28,00 | 29,00 | 29,00 | +0,0% | +3,6% | +0,0% | 112,00 | 78,40 | 78,40 | 81,20 | 81,20 |
+| Glifosato | 25,00 | 32,50 | 32,50 | 32,50 | 32,50 | +0,0% | +0,0% | +0,0% | 150,00 | 195,00 | 195,00 | 195,00 | 195,00 |
+| Ajipower | 23,00 | 20,00 | 20,00 | 20,00 | 20,00 | +0,0% | +0,0% | +0,0% | 64,40 | 56,00 | 56,00 | 56,00 | 56,00 |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **1.903,04** | **1.773,20** | **1.796,60** | 1.759,39 | **1.746,96** |
 
 [^kaiso-note]: Kaiso 250 foi descontinuado pelo fabricante e substituído por
     Kaiso Max a partir de 08/2026. Preço cotado: R\$540,00 a embalagem de 5 L =
@@ -348,21 +363,18 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
     09/2026 — o valor original do painel se referia a uma embalagem de 10 L, não
     a 1 L.
 
-[^caulim-note]: Unidade corrigida em 09/2026: a cotação é por embalagem de
-    **10 kg** (saco), não por kg avulso. R\$22,00/saco em Jul/2024 e R\$25,00/saco
-    em agosto/2026. A partir de setembro/2026 o mercado só oferece saco de
-    **25 kg** — o preço cotado (R\$22,00/saco de 25kg) foi convertido para a base
-    de 10kg do catálogo (22 ÷ 25 × 10 = R\$8,80), por isso a queda de −64,8% é um
-    efeito de conversão de unidade, não uma queda real de preço do produto. Em outubro/2026 o preço é a média de sete cotações do saco de 25 kg (R\$23,50), equivalente a R\$9,40 na base de 10 kg (+6,8% frente a setembro).
+[^caulim-note]: **Revisado em 19/12/2026.** A unidade do Caulim é o **saco de 25 kg** em todos os períodos (painel 2024: R\$22,00 por saco, 4 sacos/ha = R\$88,00/ha) e os preços coletados entram **sem conversão**. A versão publicada em 19/11/2026 convertia, por engano, os preços de setembro e outubro para uma base de 10 kg (22 ÷ 25 × 10), o que fazia o item cair de R\$100,00/ha para R\$35,20/ha em setembro; com a correção, setembro fica em R\$88,00/ha. Em outubro/2026 o preço é a média de sete cotações do saco de 25 kg (R\$23,50).
 
 [^curyom-note]: Em outubro/2026 o Curyom foi cotado a R\$75,00/L, contra R\$128,00 em setembro (−41,4%). Valor conferido e confirmado pela coordenação do projeto.
 
 Variação do subgrupo Fitossanitários (Manga): Jul/2024 → Ago/2026: **−6,8%**;
-Ago → Set/2026: **−1,7%** (queda concentrada no efeito de conversão do Caulim —
-sem ele, o subgrupo teria subido no mês). Treze dos dezoito itens cotados
+Ago → Set/2026: **+1,3%** (valor revisado em 19/12/2026 com a correção da unidade do
+Caulim; a versão anterior mostrava −1,7%). Treze dos dezoito itens cotados
 caíram de preço entre Jul/2024 e Ago/2026.
 
-**Outubro/2026:** Set → Out: **−2,3%** (R\$1.743,80/ha → R\$1.702,99/ha). Principais altas: Conect e Adesil; principais quedas: Curyom e Tenaz. Todos os 18 itens foram cotados em outubro. Vários itens passaram a ser a média de mais de uma cotação (Decis, Success, Kumulus e Caulim).
+**Outubro/2026:** Set → Out: **−2,1%** (R\$1.796,60/ha → R\$1.759,39/ha). Principais altas: Conect e Caulim; principais quedas: Curyom e Tenaz. Todos os 18 itens foram cotados em outubro. Vários itens passaram a ser a média de mais de uma cotação (Decis, Success, Kumulus e Caulim).
+
+**Novembro/2026:** Out → Nov: **−0,7%** (R\$1.759,39/ha → R\$1.746,96/ha). Principais altas: —; principais quedas: Kumulus e Succes. Variações de preço de 10% ou mais: Kumulus (−11,4%). Todos os 18 itens foram cotados em novembro. Decis, Success, Kumulus e Caulim são médias de várias cotações (Caulim: 5 sacos de 25 kg, R$ 21,00 a R$ 26,00).
 
 Um item foi **excluído da cesta** por decisão do painel: Rival (produto
 descontinuado pelo fabricante, sem substituto definido).
@@ -372,31 +384,31 @@ descontinuado pelo fabricante, sem substituto definido).
 Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
 Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
-| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Uréia | 3,00 | 3,44 | 3,64 | 3,80 | +5,8% | +4,4% | 300,00 | 344,00 | 364,00 | 380,00 |
-| Cloreto de Potássio | 2,681 | 3,00 | 3,00 | 3,00 | +0,0% | +0,0% | 1.356,59 | 1.518,00 | 1.518,00 | 1.518,00 |
-| MAP | 7,14 | 11,92 | 12,60 | 13,72 | +5,7% | +8,9% | 1.520,82 | 2.538,96 | 2.683,80 | 2.922,36 |
-| Nitrato de Cálcio | 2,56 | 2,66 | 2,88 | 2,84 | +8,3% | −1,4% | 1.809,92 | 1.880,62 | 2.036,16 | 2.007,88 |
-| Sulfato de Potássio | 5,40 | 5,48 | 5,68 | 6,40 | +3,6% | +12,7% | 2.824,20 | 2.866,04 | 2.970,64 | 3.347,20 |
-| Óxido de Magnésio | 1,52 | 2,40 | 2,316 | 2,24 | −3,5% | −3,3% | 396,72 | 626,40 | 604,48 | 584,64 |
-| Sulfato de Magnésio | 1,90 | 2,92 | 2,92 | 2,88 | +0,0% | −1,4% | 1.343,30 | 2.064,44 | 2.064,44 | 2.036,16 |
-| Cloreto de Cálcio | 2,33 | 2,52 | 2,44 | 2,44 | −3,2% | +0,0% | 223,68 | 241,92 | 234,24 | 234,24 |
-| Amiorgan | 2,64 | 4,12 | 4,12 | 4,12 | +0,0% | +0,0% | 528,00 | 824,00 | 824,00 | 824,00 |
-| Esterco[^esterco-note] | 115,00 | 100,00 | 100,00 | 230,00 | +0,0% | +130,0% | 5.750,00 | 5.000,00 | 5.000,00 | 11.500,00 |
-| MKP | 10,791 | 12,48 | 12,48 | 13,20 | +0,0% | +5,8% | 183,45 | 212,16 | 212,16 | 224,40 |
-| Fixaflor[^fixaflor-note] | 38,00 | 120,00 | 131,00 | 127,35 | +9,2% | −2,8% | 266,00 | 840,00 | 917,00 | 891,45 |
-| Amino Plus | 14,50 | 20,60 | 18,00 | 18,00 | −12,6% | +0,0% | 667,00 | 947,60 | 828,00 | 828,00 |
-| Ajifol Boro | 15,00 | 21,90 | 21,90 | 21,90 | +0,0% | +0,0% | 180,00 | 262,80 | 262,80 | 262,80 |
-| Cobre Quelatizado | 270,00 | 327,00 | 328,00 | 298,00 | +0,3% | −9,1% | 1.080,00 | 1.308,00 | 1.312,00 | 1.192,00 |
-| Fosfito de potássio[^fosfito-note] | 17,50 | 84,40 | 84,60 | 84,60 | +0,2% | +0,0% | 350,00 | 1.688,00 | 1.692,00 | 1.692,00 |
-| Crop Set[^cropset-note] | 132,60 | 140,00 | 140,00 | 179,25 | +0,0% | +28,0% | 1.326,00 | 1.400,00 | 1.400,00 | 1.792,50 |
-| Physiogrow | 96,60 | 110,00 | 118,00 | 111,70 | +7,3% | −5,3% | 676,20 | 770,00 | 826,00 | 781,90 |
-| BVL Estrutural (irraizante) | 34,00 | 86,60 | 86,60 | 86,60 | +0,0% | +0,0% | 95,20 | 242,48 | 242,48 | 242,48 |
-| Leonardita[^leonardita-note] | 90,00 | 88,00 | 88,00 | 64,00 | +0,0% | −27,3% | 108,00 | 105,60 | 105,60 | 76,80 |
-| Ajifol Calcio | 16,50 | 21,20 | 21,20 | 21,20 | +0,0% | +0,0% | 82,50 | 106,00 | 106,00 | 106,00 |
-| Cálcio Marinho (Algen) | 1,60 | 1,96 | 1,96 | 1,96 | +0,0% | +0,0% | 192,00 | 235,20 | 235,20 | 235,20 |
-| **SUBTOTAL** |  |  |  |  |  |  | **21.259,58** | **26.022,22** | **26.439,00** | **33.680,01** |
+| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | p Nov/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | Δ% (Out→Nov) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 | R\$/ha Nov/2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Uréia | 3,00 | 3,44 | 3,64 | 3,80 | 3,88 | +5,8% | +4,4% | +2,1% | 300,00 | 344,00 | 364,00 | 380,00 | 388,00 |
+| Cloreto de Potássio | 2,681 | 3,00 | 3,00 | 3,00 | 3,36 | +0,0% | +0,0% | +12,0% | 1.356,59 | 1.518,00 | 1.518,00 | 1.518,00 | 1.700,16 |
+| MAP | 7,14 | 11,92 | 12,60 | 13,72 | 13,40 | +5,7% | +8,9% | −2,3% | 1.520,82 | 2.538,96 | 2.683,80 | 2.922,36 | 2.854,20 |
+| Nitrato de Cálcio | 2,56 | 2,66 | 2,88 | 2,84 | 2,84 | +8,3% | −1,4% | +0,0% | 1.809,92 | 1.880,62 | 2.036,16 | 2.007,88 | 2.007,88 |
+| Sulfato de Potássio | 5,40 | 5,48 | 5,68 | 6,40 | 6,64 | +3,6% | +12,7% | +3,7% | 2.824,20 | 2.866,04 | 2.970,64 | 3.347,20 | 3.472,72 |
+| Óxido de Magnésio | 1,52 | 2,40 | 2,316 | 2,24 | 2,24 | −3,5% | −3,3% | +0,0% | 396,72 | 626,40 | 604,48 | 584,64 | 584,64 |
+| Sulfato de Magnésio | 1,90 | 2,92 | 2,92 | 2,88 | 2,88 | +0,0% | −1,4% | +0,0% | 1.343,30 | 2.064,44 | 2.064,44 | 2.036,16 | 2.036,16 |
+| Cloreto de Cálcio | 2,33 | 2,52 | 2,44 | 2,44 | 2,60 | −3,2% | +0,0% | +6,6% | 223,68 | 241,92 | 234,24 | 234,24 | 249,60 |
+| Amiorgan | 2,64 | 4,12 | 4,12 | 4,12 | 4,12 | +0,0% | +0,0% | +0,0% | 528,00 | 824,00 | 824,00 | 824,00 | 824,00 |
+| Esterco[^esterco-note][^mant-esterco] | 115,00 | 100,00 | 100,00 | 230,00 | 230,00 | +0,0% | +130,0% | +0,0% | 5.750,00 | 5.000,00 | 5.000,00 | 11.500,00 | 11.500,00 |
+| MKP | 10,791 | 12,48 | 12,48 | 13,20 | 13,20 | +0,0% | +5,8% | +0,0% | 183,45 | 212,16 | 212,16 | 224,40 | 224,40 |
+| Fixaflor[^fixaflor-note] | 38,00 | 120,00 | 131,00 | 127,35 | 119,76 | +9,2% | −2,8% | −6,0% | 266,00 | 840,00 | 917,00 | 891,45 | 838,32 |
+| Amino Plus | 14,50 | 20,60 | 18,00 | 18,00 | 18,00 | −12,6% | +0,0% | +0,0% | 667,00 | 947,60 | 828,00 | 828,00 | 828,00 |
+| Ajifol Boro | 15,00 | 21,90 | 21,90 | 21,90 | 21,90 | +0,0% | +0,0% | +0,0% | 180,00 | 262,80 | 262,80 | 262,80 | 262,80 |
+| Cobre Quelatizado | 270,00 | 327,00 | 328,00 | 298,00 | 298,00 | +0,3% | −9,1% | +0,0% | 1.080,00 | 1.308,00 | 1.312,00 | 1.192,00 | 1.192,00 |
+| Fosfito de potássio[^fosfito-note] | 17,50 | 84,40 | 84,60 | 84,60 | 84,60 | +0,2% | +0,0% | +0,0% | 350,00 | 1.688,00 | 1.692,00 | 1.692,00 | 1.692,00 |
+| Crop Set[^cropset-note] | 132,60 | 140,00 | 140,00 | 179,25 | 180,75 | +0,0% | +28,0% | +0,8% | 1.326,00 | 1.400,00 | 1.400,00 | 1.792,50 | 1.807,50 |
+| Physiogrow | 96,60 | 110,00 | 118,00 | 111,70 | 102,17 | +7,3% | −5,3% | −8,5% | 676,20 | 770,00 | 826,00 | 781,90 | 715,19 |
+| BVL Estrutural (irraizante)[^mant-bvl] | 34,00 | 86,60 | 86,60 | 86,60 | 86,60 | +0,0% | +0,0% | +0,0% | 95,20 | 242,48 | 242,48 | 242,48 | 242,48 |
+| Leonardita[^leonardita-note] | 90,00 | 88,00 | 88,00 | 64,00 | 64,00 | +0,0% | −27,3% | +0,0% | 108,00 | 105,60 | 105,60 | 76,80 | 76,80 |
+| Ajifol Calcio | 16,50 | 21,20 | 21,20 | 21,20 | 21,20 | +0,0% | +0,0% | +0,0% | 82,50 | 106,00 | 106,00 | 106,00 | 106,00 |
+| Cálcio Marinho (Algen) | 1,60 | 1,96 | 1,96 | 1,96 | 1,96 | +0,0% | +0,0% | +0,0% | 192,00 | 235,20 | 235,20 | 235,20 | 235,20 |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **21.259,58** | **26.022,22** | **26.439,00** | 33.680,01 | **33.838,05** |
 
 [^fixaflor-note]: Alta de 215,8% (Jul/24→Ago/26: R\$38,00 → R\$120,00/L) — bem
     acima do padrão do grupo, vale confirmar produto/formulação e unidade
@@ -415,6 +427,10 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 [^leonardita-note]: Em outubro/2026 o item foi cotado em outra marca (Blinplex, embalagem de 20 kg); a queda de −27,3% pode refletir a troca de produto e não apenas variação de preço.
 
+[^mant-esterco]: Em novembro/2026 o Esterco foi mantido em R\$230,00/m³, o mesmo valor de outubro, por decisão da coordenação (não houve nova cotação).
+
+[^mant-bvl]: **Preço de outubro mantido** (R\$86,60/L; embalagem de 5 L a R\$433,00) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+
 Variação do subgrupo Fertilizantes (Uva): Jul/2024 → Ago/2026: **+22,4%**
 (recalculado com Esterco e BVL Estrutural já incluídos); Ago → Set/2026:
 **+1,6%** — bem mais estável que o salto desde 2024, como esperado. Vinte dos
@@ -422,6 +438,8 @@ vinte e dois itens cotados subiram de Jul/2024 a Ago/2026; dois caíram
 (Leonardita e Esterco).
 
 **Outubro/2026:** Set → Out: **+27,4%** (R\$26.439,00/ha → R\$33.680,01/ha). Principais altas: Esterco e Crop Set; principais quedas: Cobre Quelatizado e Physiogrow. Todos os 22 itens foram cotados em outubro. O Esterco (50 m³/ha) responde por R\$6.500,00/ha dos R\$7.241,01/ha de alta; sem ele, o subgrupo teria variado +2,8%.
+
+**Novembro/2026:** Out → Nov: **+0,5%** (R\$33.680,01/ha → R\$33.838,05/ha). Principais altas: Cloreto de Potássio e Sulfato de Potássio; principais quedas: MAP e Physiogrow. Variações de preço de 10% ou mais: Cloreto de Potássio (+12,0%). O Esterco (mantido em R$230,00/m³ por decisão da coordenação) e o BVL Estrutural (aguardando cotação, prevista para 21/12/2026) ficaram com o preço de outubro.
 
 Um item ficou **sem cotação** nos dois meses e foi **excluído da cesta**: Crop
 Zinco.
@@ -431,10 +449,10 @@ Zinco.
 Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
 Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
-| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Gesso[^gesso-note] | 850,00 | 380,00 | 360,00 | 360,00 | −5,3% | +0,0% | 2.550,00 | 1.140,00 | 1.080,00 | 1.080,00 |
-| **SUBTOTAL** |  |  |  |  |  |  | **2.550,00** | **1.140,00** | **1.080,00** | **1.080,00** |
+| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | p Nov/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | Δ% (Out→Nov) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 | R\$/ha Nov/2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Gesso[^gesso-note] | 850,00 | 380,00 | 360,00 | 360,00 | 400,00 | −5,3% | +0,0% | +11,1% | 2.550,00 | 1.140,00 | 1.080,00 | 1.080,00 | 1.200,00 |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **2.550,00** | **1.140,00** | **1.080,00** | 1.080,00 | **1.200,00** |
 
 [^gesso-note]: Preço-base Jul/2024 (R\$850,00/ton) sob suspeita de erro, mas
     mantido sem alteração até confirmação — as quedas (−55,3% Jul→Ago, −5,3%
@@ -444,43 +462,45 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 **Outubro/2026:** o Gesso foi cotado a R\$360,00/t, sem variação frente a setembro.
 
+**Novembro/2026:** o Gesso foi cotado a R\$400,00/t, +11,1% frente a outubro.
+
 ### Uva — Produtos Fitossanitários (regime A)
 
 Período-base: **agosto/2026** (primeiro mês completo de coleta). Fonte da coleta:
 Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
-| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Alto 100 | 108,00 | 103,00 | 104,00 | 105,00 | +1,0% | +1,0% | 86,40 | 82,40 | 83,20 | 84,00 |
-| Score | 95,60 | 86,00 | 86,00 | 86,00 | +0,0% | +0,0% | 38,24 | 34,40 | 34,40 | 34,40 |
-| Miravis Duo | 200,00 | 278,00 | 288,00 | 270,00 | +3,6% | −6,2% | 120,00 | 166,80 | 172,80 | 162,00 |
-| Tutor[^tutor-note] | 86,00 | 100,00 | 87,60 | 84,00 | −12,4% | −4,1% | 516,00 | 600,00 | 525,60 | 504,00 |
-| Zorvec | 700,00 | 570,00 | 630,00 | 654,00 | +10,5% | +3,8% | 2.240,00 | 1.824,00 | 2.016,00 | 2.092,80 |
-| Forum | 285,00 | 250,00 | 270,00 | 269,96 | +8,0% | −0,0% | 513,00 | 450,00 | 486,00 | 485,93 |
-| Nativo | 87,00 | 94,00 | 98,00 | 98,00 | +4,3% | +0,0% | 261,00 | 282,00 | 294,00 | 294,00 |
-| Amistar WG | 280,00 | 354,00 | 350,00 | 350,00 | −1,1% | +0,0% | 134,40 | 169,92 | 168,00 | 168,00 |
-| Ranman | 600,00 | 684,00 | 685,00 | 680,00 | +0,1% | −0,7% | 180,00 | 205,20 | 205,50 | 204,00 |
-| Ridomil | 130,00 | 145,00 | 145,00 | 145,00 | +0,0% | +0,0% | 650,00 | 725,00 | 725,00 | 725,00 |
-| Kumulus DF | 13,10 | 20,20 | 22,00 | 19,98 | +8,9% | −9,2% | 209,60 | 323,20 | 352,00 | 319,68 |
-| Revus | 300,00 | 345,00 | 345,00 | 345,00 | +0,0% | +0,0% | 600,00 | 690,00 | 690,00 | 690,00 |
-| Cercobin | 71,00 | 66,00 | 65,00 | 66,00 | −1,5% | +1,5% | 85,20 | 79,20 | 78,00 | 79,20 |
-| Abamex[^abamex-uva-note] | 21,10 | 93,00 | 96,00 | 96,00 | +3,2% | +0,0% | 42,20 | 186,00 | 192,00 | 192,00 |
-| Talstar | 87,00 | 58,00 | 60,00 | 60,00 | +3,4% | +0,0% | 87,00 | 58,00 | 60,00 | 60,00 |
-| Borneo[^borneo-uva-note] | 150,00 | 412,00 | 382,00 | 398,00 | −7,3% | +4,2% | 225,00 | 309,00 | 286,50 | 298,50 |
-| Provado | 73,00 | 58,00 | 60,00 | 60,00 | +3,4% | +0,0% | 219,00 | 174,00 | 180,00 | 180,00 |
-| Decis | 180,00 | 80,00 | 84,00 | 83,81 | +5,0% | −0,2% | 360,00 | 160,00 | 168,00 | 167,62 |
-| Delegate | 2.300,00 | 2.000,00 | 2.200,00 | 1.720,00 | +10,0% | −21,8% | 1.104,00 | 960,00 | 1.056,00 | 825,60 |
-| Actara | 215,00 | 211,00 | 210,00 | 210,00 | −0,5% | +0,0% | 584,80 | 573,92 | 571,20 | 571,20 |
-| Reglone (Herbicida de contato)[^reglone-uva-note] | 160,00 | 28,75 | 30,30 | 30,30 | +5,4% | +0,0% | 1.600,00 | 57,50 | 60,60 | 60,60 |
-| Serenade | 49,00 | 50,80 | 52,00 | 48,80 | +2,4% | −6,2% | 196,00 | 203,20 | 208,00 | 195,20 |
-| Silwet L77 | 140,00 | 130,00 | 150,00 | 158,40 | +15,4% | +5,6% | 1.827,00 | 1.696,50 | 1.957,50 | 2.067,12 |
-| Ethrel 720[^ethrel-uva-note] | 190,00 | 145,00 | 142,00 | 138,00 | −2,1% | −2,8% | 190,00 | 145,00 | 142,00 | 138,00 |
-| Cianamida Hidrogenada (Dormex) | 165,00 | 145,00 | 145,00 | 156,41 | +0,0% | +7,9% | 1.155,00 | 1.015,00 | 1.015,00 | 1.094,87 |
-| Progibb[^progibb-uva-note] | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 | +0,0% | +0,0% | 560,00 | 560,00 | 560,00 | 560,00 |
-| Cera trap[^cera-note] | 37,00 | 49,30 | 60,00 | 46,55 | +21,7% | −22,4% | 74,00 | 98,60 | 120,00 | 93,10 |
-| Select | 46,00 | 52,00 | 54,00 | 52,00 | +3,8% | −3,7% | 230,00 | 260,00 | 270,00 | 260,00 |
-| Dual Gold | 69,00 | 45,00 | 45,25 | 45,25 | +0,6% | +0,0% | 276,00 | 180,00 | 181,00 | 181,00 |
-| **SUBTOTAL** |  |  |  |  |  |  | **14.363,84** | **12.268,84** | **12.858,30** | **12.787,82** |
+| Item | p₀ Jul/2024 | p Ago/2026 | p Set/2026 | p Out/2026 | p Nov/2026 | Δ% (Ago→Set) | Δ% (Set→Out) | Δ% (Out→Nov) | R\$/ha Jul/2024 | R\$/ha Ago/2026 | R\$/ha Set/2026 | R\$/ha Out/2026 | R\$/ha Nov/2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Alto 100 | 108,00 | 103,00 | 104,00 | 105,00 | 105,00 | +1,0% | +1,0% | +0,0% | 86,40 | 82,40 | 83,20 | 84,00 | 84,00 |
+| Score | 95,60 | 86,00 | 86,00 | 86,00 | 86,00 | +0,0% | +0,0% | +0,0% | 38,24 | 34,40 | 34,40 | 34,40 | 34,40 |
+| Miravis Duo | 200,00 | 278,00 | 288,00 | 270,00 | 270,00 | +3,6% | −6,2% | +0,0% | 120,00 | 166,80 | 172,80 | 162,00 | 162,00 |
+| Tutor[^tutor-note][^mant-tutor] | 86,00 | 100,00 | 87,60 | 84,00 | 84,00 | −12,4% | −4,1% | +0,0% | 516,00 | 600,00 | 525,60 | 504,00 | 504,00 |
+| Zorvec[^mant-zorvec] | 700,00 | 570,00 | 630,00 | 654,00 | 654,00 | +10,5% | +3,8% | +0,0% | 2.240,00 | 1.824,00 | 2.016,00 | 2.092,80 | 2.092,80 |
+| Forum[^mant-forum] | 285,00 | 250,00 | 270,00 | 269,96 | 269,96 | +8,0% | −0,0% | +0,0% | 513,00 | 450,00 | 486,00 | 485,93 | 485,93 |
+| Nativo | 87,00 | 94,00 | 98,00 | 98,00 | 98,00 | +4,3% | +0,0% | +0,0% | 261,00 | 282,00 | 294,00 | 294,00 | 294,00 |
+| Amistar WG | 280,00 | 354,00 | 350,00 | 350,00 | 350,00 | −1,1% | +0,0% | +0,0% | 134,40 | 169,92 | 168,00 | 168,00 | 168,00 |
+| Ranman | 600,00 | 684,00 | 685,00 | 680,00 | 680,00 | +0,1% | −0,7% | +0,0% | 180,00 | 205,20 | 205,50 | 204,00 | 204,00 |
+| Ridomil[^ridomil-nov] | 130,00 | 145,00 | 145,00 | 145,00 | 175,00 | +0,0% | +0,0% | +20,7% | 650,00 | 725,00 | 725,00 | 725,00 | 875,00 |
+| Kumulus DF | 13,10 | 20,20 | 22,00 | 19,98 | 17,70 | +8,9% | −9,2% | −11,4% | 209,60 | 323,20 | 352,00 | 319,68 | 283,20 |
+| Revus | 300,00 | 345,00 | 345,00 | 345,00 | 345,00 | +0,0% | +0,0% | +0,0% | 600,00 | 690,00 | 690,00 | 690,00 | 690,00 |
+| Cercobin | 71,00 | 66,00 | 65,00 | 66,00 | 66,00 | −1,5% | +1,5% | +0,0% | 85,20 | 79,20 | 78,00 | 79,20 | 79,20 |
+| Abamex[^abamex-uva-note] | 21,10 | 93,00 | 96,00 | 96,00 | 96,00 | +3,2% | +0,0% | +0,0% | 42,20 | 186,00 | 192,00 | 192,00 | 192,00 |
+| Talstar | 87,00 | 58,00 | 60,00 | 60,00 | 60,00 | +3,4% | +0,0% | +0,0% | 87,00 | 58,00 | 60,00 | 60,00 | 60,00 |
+| Borneo[^borneo-uva-note] | 150,00 | 412,00 | 382,00 | 398,00 | 398,00 | −7,3% | +4,2% | +0,0% | 225,00 | 309,00 | 286,50 | 298,50 | 298,50 |
+| Provado | 73,00 | 58,00 | 60,00 | 60,00 | 60,00 | +3,4% | +0,0% | +0,0% | 219,00 | 174,00 | 180,00 | 180,00 | 180,00 |
+| Decis | 180,00 | 80,00 | 84,00 | 83,81 | 81,25 | +5,0% | −0,2% | −3,1% | 360,00 | 160,00 | 168,00 | 167,62 | 162,50 |
+| Delegate | 2.300,00 | 2.000,00 | 2.200,00 | 1.720,00 | 1.720,00 | +10,0% | −21,8% | +0,0% | 1.104,00 | 960,00 | 1.056,00 | 825,60 | 825,60 |
+| Actara | 215,00 | 211,00 | 210,00 | 210,00 | 210,00 | −0,5% | +0,0% | +0,0% | 584,80 | 573,92 | 571,20 | 571,20 | 571,20 |
+| Reglone (Herbicida de contato)[^reglone-uva-note] | 160,00 | 28,75 | 30,30 | 30,30 | 30,30 | +5,4% | +0,0% | +0,0% | 1.600,00 | 57,50 | 60,60 | 60,60 | 60,60 |
+| Serenade | 49,00 | 50,80 | 52,00 | 48,80 | 43,76 | +2,4% | −6,2% | −10,3% | 196,00 | 203,20 | 208,00 | 195,20 | 175,04 |
+| Silwet 806[^silwet-note] | 140,00 | 130,00 | 150,00 | 158,40 | 158,33 | +15,4% | +5,6% | −0,0% | 1.827,00 | 1.696,50 | 1.957,50 | 2.067,12 | 2.066,21 |
+| Ethrel 720[^ethrel-uva-note] | 190,00 | 145,00 | 142,00 | 138,00 | 130,30 | −2,1% | −2,8% | −5,6% | 190,00 | 145,00 | 142,00 | 138,00 | 130,30 |
+| Cianamida Hidrogenada (Dormex) | 165,00 | 145,00 | 145,00 | 156,41 | 151,12 | +0,0% | +7,9% | −3,4% | 1.155,00 | 1.015,00 | 1.015,00 | 1.094,87 | 1.057,84 |
+| Progibb[^progibb-uva-note] | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 | +0,0% | +0,0% | +0,0% | 560,00 | 560,00 | 560,00 | 560,00 | 560,00 |
+| CeraTrap[^cera-note][^mant-cera] | 37,00 | 49,30 | 60,00 | 46,55 | 46,55 | +21,7% | −22,4% | +0,0% | 74,00 | 98,60 | 120,00 | 93,10 | 93,10 |
+| Select | 46,00 | 52,00 | 54,00 | 52,00 | 52,00 | +3,8% | −3,7% | +0,0% | 230,00 | 260,00 | 270,00 | 260,00 | 260,00 |
+| Dual Gold | 69,00 | 45,00 | 45,25 | 45,25 | 45,25 | +0,6% | +0,0% | +0,0% | 276,00 | 180,00 | 181,00 | 181,00 | 181,00 |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **14.363,84** | **12.268,84** | **12.858,30** | 12.787,82 | **12.830,41** |
 
 [^tutor-note]: Kocide foi descontinuado pelo fabricante e substituído por Tutor
     (BASF) a partir de 09/2026. O preço de agosto (R\$100,00) ainda se refere ao
@@ -514,6 +534,18 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 [^cera-note]: A média de outubro (R\$46,55/L) combina baldes de 5 L (R\$56,56/L) e de 20 L (R\$41,90 a R\$45,75/L); a queda de −22,4% reflete em parte a mistura de embalagens.
 
+[^silwet-note]: **Substituição de produto em novembro/2026.** O Silwet L77 (superespalhante organossilicone) não é encontrado no comércio local; passou a ser cotado o **Silwet 806**, superespalhante organossilicone vendido nas lojas da região. Os preços de agosto a outubro referem-se ao Silwet L77; em novembro o Silwet 806 foi cotado a R\$158,33/L (média de 3 cotações: R\$170,00/L e 5 L a R\$750,00 e R\$775,00), contra R\$158,40 em outubro, de modo que a troca não gerou salto de preço. O p₀ Jul/2024 do painel é mantido como referência histórica do produto anterior.
+
+[^mant-cera]: **Preço de outubro mantido** (R\$46,55/L) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+
+[^mant-tutor]: **Preço de outubro mantido** (R\$84,00/kg; saco de 25 kg a R\$2.100,00) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+
+[^mant-zorvec]: **Preço de outubro mantido** (R\$654,00/L) por falta de cotação em novembro; nova cotação prevista para 21/12/2026. O Zorvec existe em duas marcas (Encantia e Vinabel) e ainda não se sabe qual delas serviu de base dos preços coletados; **a confirmar**.
+
+[^mant-forum]: **Preço de outubro mantido** (R\$269,96/kg) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+
+[^ridomil-nov]: Em novembro/2026 o Ridomil foi cotado a R\$175,00/kg, contra R\$145,00 em outubro (+20,7%), depois de quatro meses sem variação. **Valor a confirmar.**
+
 Variação do subgrupo Fitossanitários (Uva): Jul/2024 → Ago/2026: **−14,6%**
 (recalculado com a correção do Ethrel 720); Ago → Set/2026: **+4,8%**. Treze
 dos vinte e oito itens cotados subiram de Jul/2024 a Ago/2026, quinze caíram —
@@ -521,7 +553,9 @@ mas vários dos que mais pesam (assinalados acima) seguem com variações grande
 demais para aceitar sem confirmação, então essas leituras devem ser tratadas
 como provisórias.
 
-**Outubro/2026:** Set → Out: **−0,5%** (R\$12.858,30/ha → R\$12.787,82/ha). Principais altas: Silwet L77 e Cianamida Hidrogenada (Dormex); principais quedas: Delegate e Kumulus DF. Todos os 29 itens foram cotados em outubro. Itens com média de várias cotações em outubro: Dormex, Cera trap, Silwet L77, Forum, Zorvec e Decis, entre outros.
+**Outubro/2026:** Set → Out: **−0,5%** (R\$12.858,30/ha → R\$12.787,82/ha). Principais altas: Silwet 806 e Cianamida Hidrogenada (Dormex); principais quedas: Delegate e Kumulus DF. Todos os 29 itens foram cotados em outubro. Itens com média de várias cotações em outubro: Dormex, CeraTrap, Silwet 806, Forum, Zorvec e Decis, entre outros.
+
+**Novembro/2026:** Out → Nov: **+0,3%** (R\$12.787,82/ha → R\$12.830,41/ha). Principais altas: Ridomil; principais quedas: Cianamida Hidrogenada (Dormex) e Kumulus DF. Variações de preço de 10% ou mais: Ridomil (+20,7%), Kumulus DF (−11,4%), Serenade (−10,3%). Quatro itens (CeraTrap, Tutor, Zorvec e Forum) ficaram com o preço de outubro por falta de cotação, a obter em 21/12/2026. Itens com média de várias cotações em novembro: Dormex, Ethrel 720, Silwet 806, Serenade, Decis e Kumulus, entre outros.
 
 Um item foi **excluído da cesta**: Karate Zeon, por não ter registro para a
 cultura da uva. Serenade, que ficou sem cotação em agosto, já tem preço desde
