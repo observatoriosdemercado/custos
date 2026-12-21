@@ -30,13 +30,13 @@ execute:
 > **Nota de construção:** este documento é incrementado item por item, conforme os
 > subgrupos da cesta são validados. Por enquanto contém **Fertilizantes** e
 > **Produtos Fitossanitários da Manga**, e **Fertilizantes, Corretivos e Produtos
-> Fitossanitários da Uva**, já com quatro meses de coleta (agosto a novembro/2026, este último ainda provisório na uva)
+> Fitossanitários da Uva**, já com quatro meses de coleta (agosto a novembro/2026)
 > — alguns itens ainda com pontos em aberto (ver notas de rodapé). Os demais
 > tópicos serão adicionados nas próximas sessões.
 
 > **Nota de revisão (19/12/2026):** corrigida a unidade do **Caulim** (manga), cotado por **saco de 25 kg** em todos os períodos. A versão publicada em 19/11/2026 convertia, por engano, os preços de setembro e outubro para uma base de 10 kg. Com a correção, mudam apenas os números da manga em **setembro** e **outubro** (Fitossanitários, subíndice de insumos, ICP-M geral e custo por hectare). Agosto (base da série) e a uva não se alteram.
 
-> **Resultado provisório de novembro/2026 (19/12/2026):** a coleta da manga está completa. Na uva, cinco itens ainda não tiveram cotação em novembro e entram com o **preço de outubro**: BVL Estrutural, CeraTrap, Tutor, Zorvec e Forum; o Esterco também foi mantido em R\$230,00/m³, por decisão da coordenação. As cotações pendentes serão obtidas em **21/12/2026**, e os números da uva de novembro serão então atualizados. Continuam a confirmar a alta do Sulfato de Amônia (manga, +15%) e a do Ridomil (uva, +21%). Na uva, o **Silwet L77** foi substituído pelo **Silwet 806**, único superespalhante organossilicone encontrado no comércio local (ver nota de rodapé).
+> **Resultado de novembro/2026 (21/12/2026):** coleta completa na manga e na uva. Na uva, o **Silwet L77** foi substituído pelo **Silwet 806**, único superespalhante organossilicone encontrado no comércio local, e o **Zorvec** é tratado como da marca **Vinabel** em toda a série (a marca cotada de agosto a outubro não foi registrada; por decisão da coordenação, admite-se que tenha sido o Vinabel). O **Esterco** foi cotado em novembro a R\$208,33/m³ (carga de 12 m³ a R\$2.500,00); o valor de outubro (R\$230,00/m³) foi mantido. As altas do Sulfato de Amônia, do Cloreto de Potássio, do Ridomil e do Gesso, e a queda do BVL Estrutural, foram confirmadas pela coordenação.
 
 ## Introdução
 
@@ -148,7 +148,7 @@ $$q_{i0} = \text{N° Aplicações}_i \times \text{Qtd/aplicação}_i$$
 
 ### Tratamento de cotações múltiplas e de embalagens
 
-A partir de **outubro/2026**, quando o coletor obtém mais de uma cotação para o mesmo item (lojas ou embalagens diferentes), o preço registrado é a **média simples** das cotações, todas convertidas antes para a unidade de cotação do catálogo (R\$/L, R\$/kg ou R\$ por saco de 25 kg, no caso do Caulim). Uma cotação que destoa claramente das demais pode ser descartada por decisão da coordenação, com registro na planilha de coleta (foi o caso de uma embalagem de 5 L do Zorvec). Como o preço por litro costuma variar com o tamanho da embalagem, médias que misturam embalagens são sinalizadas nas notas de rodapé. Quando um item não é cotado no mês, mantém-se provisoriamente o preço do mês anterior, com sinalização, até a obtenção da nova cotação (caso de seis itens da uva em novembro/2026).
+A partir de **outubro/2026**, quando o coletor obtém mais de uma cotação para o mesmo item (lojas ou embalagens diferentes), o preço registrado é a **média simples** das cotações, todas convertidas antes para a unidade de cotação do catálogo (R\$/L, R\$/kg ou R\$ por saco de 25 kg, no caso do Caulim). Uma cotação que destoa claramente das demais pode ser descartada por decisão da coordenação, com registro na planilha de coleta (foi o caso de uma embalagem de 5 L do Zorvec). Como o preço por litro costuma variar com o tamanho da embalagem, médias que misturam embalagens são sinalizadas nas notas de rodapé.
 
 ### Fórmulas
 
@@ -193,7 +193,7 @@ revisado semestralmente. O período-base é o primeiro mês completo de coleta
 ### Índice geral — ICP-M e ICP-U
 
 Primeiro ponto real da série: período-base **agosto/2026 = 100**, com
-setembro/2026 como primeira variação mensal observada, outubro/2026 como a segunda e novembro/2026 (provisório na uva) como a terceira. Diferente do subíndice
+setembro/2026 como primeira variação mensal observada, outubro/2026 como a segunda e novembro/2026 como a terceira. Diferente do subíndice
 da seção seguinte, este já é o **índice completo**: combina os tópicos de
 coleta mensal (regime A — fertilizantes, corretivos, fitossanitários) com os
 de regime B/C (Irrigação, Mão de obra, Colheita e Pós-colheita, Gastos Gerais,
@@ -204,17 +204,17 @@ quando há evento de reajuste.
 
 **Decomposição por tópico (índice, Ago/2026 = 100):**
 
-| Tópico | Regime | ICP-M Ago | ICP-M Set | ICP-M Out | ICP-M Nov | ICP-U Ago | ICP-U Set | ICP-U Out | ICP-U Nov (prov.) |
+| Tópico | Regime | ICP-M Ago | ICP-M Set | ICP-M Out | ICP-M Nov | ICP-U Ago | ICP-U Set | ICP-U Out | ICP-U Nov |
 |---|:--:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fertilizantes | A | 100,0 | 99,8 | 100,4 | 103,4 | 100,0 | 101,6 | 129,4 | 130,0 |
-| Produtos Fitossanitários | A | 100,0 | 101,3 | 99,2 | 98,5 | 100,0 | 104,8 | 104,2 | 104,6 |
+| Fertilizantes | A | 100,0 | 99,8 | 100,4 | 103,4 | 100,0 | 101,6 | 129,4 | 125,7 |
+| Produtos Fitossanitários | A | 100,0 | 101,3 | 99,2 | 98,5 | 100,0 | 104,8 | 104,2 | 104,4 |
 | Corretivos | A | — | — | — | — | 100,0 | 94,7 | 94,7 | 105,3 |
 | Irrigação | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Mão de obra (operações) | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Colheita e Pós-colheita | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Gastos Gerais | B | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Custos calculados | C | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-| **ICP-M / ICP-U (geral)** | | **100,0** | **100,0** | **100,0** | **100,5** | **100,0** | **100,5** | **104,2** | **104,4** |
+| **ICP-M / ICP-U (geral)** | | **100,0** | **100,0** | **100,0** | **100,5** | **100,0** | **100,5** | **104,2** | **103,8** |
 
 **Custo absoluto por hectare (C_t) e custo médio por quilo (CMe_t):**
 
@@ -229,14 +229,14 @@ painel.
 | C_t Ago/2026 (R\$/ha) | 44.238,27 | 192.289,59 |
 | C_t Set/2026 (R\$/ha) | 44.247,21 | 193.235,83 |
 | C_t Out/2026 (R\$/ha) | 44.256,27 | 200.406,36 |
-| C_t Nov/2026 (R\$/ha) | 44.479,16 | 200.726,99 (prov.) |
+| C_t Nov/2026 (R\$/ha) | 44.479,16 | 199.574,07 |
 | CMe_t Ago/2026 (R\$/kg) | 1,4746 | 5,4940 |
 | CMe_t Set/2026 (R\$/kg) | 1,4749 | 5,5210 |
 | CMe_t Out/2026 (R\$/kg) | 1,4752 | 5,7259 |
-| CMe_t Nov/2026 (R\$/kg) | 1,4826 | 5,7351 (prov.) |
+| CMe_t Nov/2026 (R\$/kg) | 1,4826 | 5,7021 |
 | Δ mensal do ICP geral (Set) | +0,02% | +0,49% |
 | Δ mensal do ICP geral (Out) | +0,02% | +3,71% |
-| Δ mensal do ICP geral (Nov) | +0,50% | +0,16% (prov.) |
+| Δ mensal do ICP geral (Nov) | +0,50% | −0,42% |
 
 Exatamente como a metodologia previa: como Irrigação, Mão de obra, Colheita e
 Custos calculados (regimes B e C) pesam mais que os insumos de regime A na
@@ -247,7 +247,7 @@ Fitossanitários da uva subindo quase 5%. A manga ficou praticamente estável
 
 **Outubro/2026.** O ICP-M ficou praticamente estável (+0,02% no mês; 100,0), com Fertilizantes em leve alta e Fitossanitários em queda. O ICP-U subiu **3,71%** (104,2), movimento concentrado em um único item: o **Esterco**, cotado a R\$230,00/m³ contra R\$100,00 em setembro (+130%). Com coeficiente de 50 m³/ha, o item acrescenta R\$6.500,00/ha ao custo e responde por cerca de 3,4 p.p. da variação do mês — sem essa mudança, o ICP-U de outubro teria variado +0,35%. O preço foi confirmado pela coordenação do projeto e mantido no cálculo.
 
-**Novembro/2026 (provisório na uva).** O ICP-M foi de 100,0 para **100,5** (+0,50% no mês), com Fertilizantes +3,0% e Fitossanitários −0,7%. O ICP-U foi de 104,2 para **104,4** (+0,16% no mês, provisório), com Fertilizantes +0,5%, Corretivos +11,1% e Fitossanitários +0,3%. Os seis itens da uva mantidos com o preço de outubro somam R\$14.918,31/ha (31,2% do subtotal de insumos da uva em novembro); a variação deles ainda é desconhecida e será incorporada quando as cotações de 21/12/2026 forem obtidas.
+**Novembro/2026.** O ICP-M foi de 100,0 para **100,5** (+0,50% no mês), com Fertilizantes +3,0% e Fitossanitários −0,7%. O ICP-U foi de 104,2 para **103,8** (−0,42% no mês), com Fertilizantes −2,9%, Corretivos +11,1% e Fitossanitários +0,2%. A variação do ICP-U decorre sobretudo da queda do Esterco (R\$208,33/m³ contra R\$230,00 em outubro; −R\$1.083,50/ha), parcialmente compensada pela alta do Gesso e do Cloreto de Potássio.
 
 **Ainda não calculáveis com os dados atuais:**
 
@@ -275,12 +275,12 @@ pelos tópicos de regime B/C.
 
 **ICP-U (Uva):**
 
-| Tópico | Ago/2026 | Set/2026 | Out/2026 | Nov/2026 (prov.) | Δ Ago→Set | Δ Set→Out | Δ Out→Nov |
+| Tópico | Ago/2026 | Set/2026 | Out/2026 | Nov/2026 | Δ Ago→Set | Δ Set→Out | Δ Out→Nov |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Corretivos | 100,0 | 94,7 | 94,7 | 105,3 | −5,3% | +0,0% | +11,1% |
-| Fertilizantes | 100,0 | 101,6 | 129,4 | 130,0 | +1,6% | +27,4% | +0,5% |
-| Produtos Fitossanitários | 100,0 | 104,8 | 104,2 | 104,6 | +4,8% | −0,5% | +0,3% |
-| **ICP-U (insumos)** | **100,0** | **102,4** | **120,6** | **121,4** | **+2,4%** | **+17,8%** | **+0,7%** |
+| Fertilizantes | 100,0 | 101,6 | 129,4 | 125,7 | +1,6% | +27,4% | −2,9% |
+| Produtos Fitossanitários | 100,0 | 104,8 | 104,2 | 104,4 | +4,8% | −0,5% | +0,2% |
+| **ICP-U (insumos)** | **100,0** | **102,4** | **120,6** | **118,5** | **+2,4%** | **+17,8%** | **−1,8%** |
 
 O custo de insumos da manga ficou praticamente estável entre agosto e setembro
 (+0,1%), enquanto o da uva subiu 2,4% no mesmo período, puxado principalmente
@@ -288,7 +288,7 @@ por Produtos Fitossanitários (+4,8%).
 
 Em **outubro**, o subíndice de insumos da manga variou +0,1% (Fertilizantes +0,6%; Fitossanitários −2,1%), enquanto o da uva subiu **17,8%**, quase inteiramente pelo Esterco. Sem a variação do Esterco, o subíndice de insumos da uva teria subido cerca de +1,7% no mês, e Fertilizantes da uva, +2,8%. Os detalhes item a item de cada tópico estão nas seções seguintes.
 
-Em **novembro**, o subíndice de insumos da manga variou +2,3% e o da uva, +0,7% (provisório, com seis itens mantidos de outubro).
+Em **novembro**, o subíndice de insumos da manga variou +2,3% e o da uva, −1,8% .
 
 ### Manga — Fertilizantes (regime A)
 
@@ -314,9 +314,9 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 | PBZ (CULTAR) | 58,00 | 45,50 | 43,00 | 41,00 | 43,00 | −5,5% | −4,7% | +4,9% | 1.289,92 | 1.011,92 | 956,32 | 911,84 | 956,32 |
 | **SUBTOTAL** |  |  |  |  |  |  |  |  | **6.949,56** | **7.820,74** | **7.806,27** | 7.852,55 | **8.087,87** |
 
-[^sulfamonio-nov]: Em novembro/2026 o Sulfato de Amônia foi cotado a R\$3,00/kg, contra R\$2,60 em outubro (+15,4%). **Valor ainda a confirmar** com a coordenação do projeto.
+[^sulfamonio-nov]: Em novembro/2026 o Sulfato de Amônia foi cotado a R\$3,00/kg, contra R\$2,60 em outubro (+15,4%). Alta **confirmada** pela coordenação do projeto.
 
-[^kcl-nov]: Em novembro/2026 o Cloreto de Potássio (solo e foliar, mesmo preço) foi cotado a R\$3,36/kg, contra R\$3,00 em outubro (+12,0%). Valor a confirmar.
+[^kcl-nov]: Em novembro/2026 o Cloreto de Potássio (solo e foliar, mesmo preço) foi cotado a R\$3,36/kg, contra R\$3,00 em outubro (+12,0%). Alta **confirmada** pela coordenação do projeto.
 
 Variação do subgrupo Fertilizantes (Manga): Jul/2024 → Ago/2026: **+12,5%**; Ago
 → Set/2026: **−0,2%** (praticamente estável — pequenas altas em nitrato de
@@ -325,7 +325,7 @@ itens, nenhum ficou sem cotação em nenhum dos três meses.
 
 **Outubro/2026:** Set → Out: **+0,6%** (R\$7.806,27/ha → R\$7.852,55/ha). Principais altas: MAP (granulado) e FTE BR12; principais quedas: PBZ (CULTAR) e Nitrato de Cálcio (solo). Todos os 15 itens foram cotados em outubro.
 
-**Novembro/2026:** Out → Nov: **+3,0%** (R\$7.852,55/ha → R\$8.087,87/ha). Principais altas: Sulfato de Amônia e Ribumin; principais quedas: —. Variações de preço de 10% ou mais: Cloreto de Potássio (via solo) (+12,0%), Cloreto de Potássio (via foliar) (+12,0%), Sulfato de Amônia (+15,4%). Todos os 15 itens foram cotados em novembro. Os aumentos do Cloreto de Potássio e do Sulfato de Amônia ainda precisam de confirmação (ver notas).
+**Novembro/2026:** Out → Nov: **+3,0%** (R\$7.852,55/ha → R\$8.087,87/ha). Principais altas: Sulfato de Amônia e Ribumin; principais quedas: —. Variações de preço de 10% ou mais: Cloreto de Potássio (via solo) (+12,0%), Cloreto de Potássio (via foliar) (+12,0%), Sulfato de Amônia (+15,4%). Todos os 15 itens foram cotados em novembro. As altas do Cloreto de Potássio e do Sulfato de Amônia foram confirmadas pela coordenação (ver notas).
 
 ### Manga — Produtos Fitossanitários (regime A)
 
@@ -395,7 +395,7 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 | Sulfato de Magnésio | 1,90 | 2,92 | 2,92 | 2,88 | 2,88 | +0,0% | −1,4% | +0,0% | 1.343,30 | 2.064,44 | 2.064,44 | 2.036,16 | 2.036,16 |
 | Cloreto de Cálcio | 2,33 | 2,52 | 2,44 | 2,44 | 2,60 | −3,2% | +0,0% | +6,6% | 223,68 | 241,92 | 234,24 | 234,24 | 249,60 |
 | Amiorgan | 2,64 | 4,12 | 4,12 | 4,12 | 4,12 | +0,0% | +0,0% | +0,0% | 528,00 | 824,00 | 824,00 | 824,00 | 824,00 |
-| Esterco[^esterco-note][^mant-esterco] | 115,00 | 100,00 | 100,00 | 230,00 | 230,00 | +0,0% | +130,0% | +0,0% | 5.750,00 | 5.000,00 | 5.000,00 | 11.500,00 | 11.500,00 |
+| Esterco[^esterco-note][^esterco-nov] | 115,00 | 100,00 | 100,00 | 230,00 | 208,33 | +0,0% | +130,0% | −9,4% | 5.750,00 | 5.000,00 | 5.000,00 | 11.500,00 | 10.416,50 |
 | MKP | 10,791 | 12,48 | 12,48 | 13,20 | 13,20 | +0,0% | +5,8% | +0,0% | 183,45 | 212,16 | 212,16 | 224,40 | 224,40 |
 | Fixaflor[^fixaflor-note] | 38,00 | 120,00 | 131,00 | 127,35 | 119,76 | +9,2% | −2,8% | −6,0% | 266,00 | 840,00 | 917,00 | 891,45 | 838,32 |
 | Amino Plus | 14,50 | 20,60 | 18,00 | 18,00 | 18,00 | −12,6% | +0,0% | +0,0% | 667,00 | 947,60 | 828,00 | 828,00 | 828,00 |
@@ -404,11 +404,11 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 | Fosfito de potássio[^fosfito-note] | 17,50 | 84,40 | 84,60 | 84,60 | 84,60 | +0,2% | +0,0% | +0,0% | 350,00 | 1.688,00 | 1.692,00 | 1.692,00 | 1.692,00 |
 | Crop Set[^cropset-note] | 132,60 | 140,00 | 140,00 | 179,25 | 180,75 | +0,0% | +28,0% | +0,8% | 1.326,00 | 1.400,00 | 1.400,00 | 1.792,50 | 1.807,50 |
 | Physiogrow | 96,60 | 110,00 | 118,00 | 111,70 | 102,17 | +7,3% | −5,3% | −8,5% | 676,20 | 770,00 | 826,00 | 781,90 | 715,19 |
-| BVL Estrutural (irraizante)[^mant-bvl] | 34,00 | 86,60 | 86,60 | 86,60 | 86,60 | +0,0% | +0,0% | +0,0% | 95,20 | 242,48 | 242,48 | 242,48 | 242,48 |
+| BVL Estrutural (irraizante)[^bvl-nov] | 34,00 | 86,60 | 86,60 | 86,60 | 68,95 | +0,0% | +0,0% | −20,4% | 95,20 | 242,48 | 242,48 | 242,48 | 193,06 |
 | Leonardita[^leonardita-note] | 90,00 | 88,00 | 88,00 | 64,00 | 64,00 | +0,0% | −27,3% | +0,0% | 108,00 | 105,60 | 105,60 | 76,80 | 76,80 |
 | Ajifol Calcio | 16,50 | 21,20 | 21,20 | 21,20 | 21,20 | +0,0% | +0,0% | +0,0% | 82,50 | 106,00 | 106,00 | 106,00 | 106,00 |
 | Cálcio Marinho (Algen) | 1,60 | 1,96 | 1,96 | 1,96 | 1,96 | +0,0% | +0,0% | +0,0% | 192,00 | 235,20 | 235,20 | 235,20 | 235,20 |
-| **SUBTOTAL** |  |  |  |  |  |  |  |  | **21.259,58** | **26.022,22** | **26.439,00** | 33.680,01 | **33.838,05** |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **21.259,58** | **26.022,22** | **26.439,00** | 33.680,01 | **32.705,13** |
 
 [^fixaflor-note]: Alta de 215,8% (Jul/24→Ago/26: R\$38,00 → R\$120,00/L) — bem
     acima do padrão do grupo, vale confirmar produto/formulação e unidade
@@ -427,9 +427,9 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 [^leonardita-note]: Em outubro/2026 o item foi cotado em outra marca (Blinplex, embalagem de 20 kg); a queda de −27,3% pode refletir a troca de produto e não apenas variação de preço.
 
-[^mant-esterco]: Em novembro/2026 o Esterco foi mantido em R\$230,00/m³, o mesmo valor de outubro, por decisão da coordenação (não houve nova cotação).
+[^esterco-nov]: Em novembro/2026 o Esterco foi cotado em carga de 12 m³ a R\$2.500,00, ou seja, **R\$208,33/m³** (contra R\$230,00 em outubro, −9,4%). Os valores de outubro e anteriores são mantidos como publicados.
 
-[^mant-bvl]: **Preço de outubro mantido** (R\$86,60/L; embalagem de 5 L a R\$433,00) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+[^bvl-nov]: Em novembro/2026 o BVL Estrutural foi cotado em embalagem de 20 L a R\$1.379,00 = **R\$68,95/L**, contra R\$86,60/L em outubro (embalagem de 5 L a R\$433,00): −20,4%. Queda **confirmada** pela coordenação; parte dela pode refletir a mudança de embalagem.
 
 Variação do subgrupo Fertilizantes (Uva): Jul/2024 → Ago/2026: **+22,4%**
 (recalculado com Esterco e BVL Estrutural já incluídos); Ago → Set/2026:
@@ -439,7 +439,7 @@ vinte e dois itens cotados subiram de Jul/2024 a Ago/2026; dois caíram
 
 **Outubro/2026:** Set → Out: **+27,4%** (R\$26.439,00/ha → R\$33.680,01/ha). Principais altas: Esterco e Crop Set; principais quedas: Cobre Quelatizado e Physiogrow. Todos os 22 itens foram cotados em outubro. O Esterco (50 m³/ha) responde por R\$6.500,00/ha dos R\$7.241,01/ha de alta; sem ele, o subgrupo teria variado +2,8%.
 
-**Novembro/2026:** Out → Nov: **+0,5%** (R\$33.680,01/ha → R\$33.838,05/ha). Principais altas: Cloreto de Potássio e Sulfato de Potássio; principais quedas: MAP e Physiogrow. Variações de preço de 10% ou mais: Cloreto de Potássio (+12,0%). O Esterco (mantido em R$230,00/m³ por decisão da coordenação) e o BVL Estrutural (aguardando cotação, prevista para 21/12/2026) ficaram com o preço de outubro.
+**Novembro/2026:** Out → Nov: **−2,9%** (R\$33.680,01/ha → R\$32.705,13/ha). Principais altas: Cloreto de Potássio e Sulfato de Potássio; principais quedas: Esterco e MAP. Variações de preço de 10% ou mais: Cloreto de Potássio (+12,0%), BVL Estrutural (irraizante) (−20,4%). Todos os 22 itens foram cotados em novembro. O Esterco foi cotado a R$208,33/m³ (carga de 12 m³ a R$2.500,00) e o BVL Estrutural, a R$68,95/L (20 L a R$1.379,00; queda confirmada pela coordenação).
 
 Um item ficou **sem cotação** nos dois meses e foi **excluído da cesta**: Crop
 Zinco.
@@ -462,7 +462,7 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 **Outubro/2026:** o Gesso foi cotado a R\$360,00/t, sem variação frente a setembro.
 
-**Novembro/2026:** o Gesso foi cotado a R\$400,00/t, +11,1% frente a outubro.
+**Novembro/2026:** o Gesso foi cotado a R\$400,00/t, +11,1% frente a outubro (alta confirmada pela coordenação).
 
 ### Uva — Produtos Fitossanitários (regime A)
 
@@ -474,9 +474,9 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 | Alto 100 | 108,00 | 103,00 | 104,00 | 105,00 | 105,00 | +1,0% | +1,0% | +0,0% | 86,40 | 82,40 | 83,20 | 84,00 | 84,00 |
 | Score | 95,60 | 86,00 | 86,00 | 86,00 | 86,00 | +0,0% | +0,0% | +0,0% | 38,24 | 34,40 | 34,40 | 34,40 | 34,40 |
 | Miravis Duo | 200,00 | 278,00 | 288,00 | 270,00 | 270,00 | +3,6% | −6,2% | +0,0% | 120,00 | 166,80 | 172,80 | 162,00 | 162,00 |
-| Tutor[^tutor-note][^mant-tutor] | 86,00 | 100,00 | 87,60 | 84,00 | 84,00 | −12,4% | −4,1% | +0,0% | 516,00 | 600,00 | 525,60 | 504,00 | 504,00 |
-| Zorvec[^mant-zorvec] | 700,00 | 570,00 | 630,00 | 654,00 | 654,00 | +10,5% | +3,8% | +0,0% | 2.240,00 | 1.824,00 | 2.016,00 | 2.092,80 | 2.092,80 |
-| Forum[^mant-forum] | 285,00 | 250,00 | 270,00 | 269,96 | 269,96 | +8,0% | −0,0% | +0,0% | 513,00 | 450,00 | 486,00 | 485,93 | 485,93 |
+| Tutor[^tutor-note] | 86,00 | 100,00 | 87,60 | 84,00 | 87,60 | −12,4% | −4,1% | +4,3% | 516,00 | 600,00 | 525,60 | 504,00 | 525,60 |
+| Zorvec[^zorvec-nov] | 700,00 | 570,00 | 630,00 | 654,00 | 650,00 | +10,5% | +3,8% | −0,6% | 2.240,00 | 1.824,00 | 2.016,00 | 2.092,80 | 2.080,00 |
+| Forum | 285,00 | 250,00 | 270,00 | 269,96 | 250,90 | +8,0% | −0,0% | −7,1% | 513,00 | 450,00 | 486,00 | 485,93 | 451,62 |
 | Nativo | 87,00 | 94,00 | 98,00 | 98,00 | 98,00 | +4,3% | +0,0% | +0,0% | 261,00 | 282,00 | 294,00 | 294,00 | 294,00 |
 | Amistar WG | 280,00 | 354,00 | 350,00 | 350,00 | 350,00 | −1,1% | +0,0% | +0,0% | 134,40 | 169,92 | 168,00 | 168,00 | 168,00 |
 | Ranman | 600,00 | 684,00 | 685,00 | 680,00 | 680,00 | +0,1% | −0,7% | +0,0% | 180,00 | 205,20 | 205,50 | 204,00 | 204,00 |
@@ -497,10 +497,10 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 | Ethrel 720[^ethrel-uva-note] | 190,00 | 145,00 | 142,00 | 138,00 | 130,30 | −2,1% | −2,8% | −5,6% | 190,00 | 145,00 | 142,00 | 138,00 | 130,30 |
 | Cianamida Hidrogenada (Dormex) | 165,00 | 145,00 | 145,00 | 156,41 | 151,12 | +0,0% | +7,9% | −3,4% | 1.155,00 | 1.015,00 | 1.015,00 | 1.094,87 | 1.057,84 |
 | Progibb[^progibb-uva-note] | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 | +0,0% | +0,0% | +0,0% | 560,00 | 560,00 | 560,00 | 560,00 | 560,00 |
-| CeraTrap[^cera-note][^mant-cera] | 37,00 | 49,30 | 60,00 | 46,55 | 46,55 | +21,7% | −22,4% | +0,0% | 74,00 | 98,60 | 120,00 | 93,10 | 93,10 |
+| CeraTrap[^cera-note][^cera-nov] | 37,00 | 49,30 | 60,00 | 46,55 | 49,30 | +21,7% | −22,4% | +5,9% | 74,00 | 98,60 | 120,00 | 93,10 | 98,60 |
 | Select | 46,00 | 52,00 | 54,00 | 52,00 | 52,00 | +3,8% | −3,7% | +0,0% | 230,00 | 260,00 | 270,00 | 260,00 | 260,00 |
 | Dual Gold | 69,00 | 45,00 | 45,25 | 45,25 | 45,25 | +0,6% | +0,0% | +0,0% | 276,00 | 180,00 | 181,00 | 181,00 | 181,00 |
-| **SUBTOTAL** |  |  |  |  |  |  |  |  | **14.363,84** | **12.268,84** | **12.858,30** | 12.787,82 | **12.830,41** |
+| **SUBTOTAL** |  |  |  |  |  |  |  |  | **14.363,84** | **12.268,84** | **12.858,30** | 12.787,82 | **12.810,41** |
 
 [^tutor-note]: Kocide foi descontinuado pelo fabricante e substituído por Tutor
     (BASF) a partir de 09/2026. O preço de agosto (R\$100,00) ainda se refere ao
@@ -536,15 +536,11 @@ Revendas de produtos, Petrolina/PE-Juazeiro/BA.
 
 [^silwet-note]: **Substituição de produto em novembro/2026.** O Silwet L77 (superespalhante organossilicone) não é encontrado no comércio local; passou a ser cotado o **Silwet 806**, superespalhante organossilicone vendido nas lojas da região. Os preços de agosto a outubro referem-se ao Silwet L77; em novembro o Silwet 806 foi cotado a R\$158,33/L (média de 3 cotações: R\$170,00/L e 5 L a R\$750,00 e R\$775,00), contra R\$158,40 em outubro, de modo que a troca não gerou salto de preço. O p₀ Jul/2024 do painel é mantido como referência histórica do produto anterior.
 
-[^mant-cera]: **Preço de outubro mantido** (R\$46,55/L) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+[^cera-nov]: Em novembro/2026 o CeraTrap foi cotado em balde de 20 L a R\$986,00 = **R\$49,30/L**, contra R\$46,55/L em outubro (média de 4 cotações em baldes de 5 L e 20 L): +5,9%. Parte da variação reflete a mudança na mistura de embalagens.
 
-[^mant-tutor]: **Preço de outubro mantido** (R\$84,00/kg; saco de 25 kg a R\$2.100,00) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
+[^zorvec-nov]: O Zorvec é vendido em duas marcas, **Encantia** e **Vinabel**. A marca cotada de agosto a outubro (média R\$654,00/L) não foi registrada; por decisão da coordenação, **admite-se que tenha sido o Vinabel**, que em novembro/2026 foi cotado a R\$650,00/L (cotação única), mantendo a série comparável. O Encantia foi cotado a R\$460,00/L (embalagem de 5 L) e fica apenas como referência, fora do índice.
 
-[^mant-zorvec]: **Preço de outubro mantido** (R\$654,00/L) por falta de cotação em novembro; nova cotação prevista para 21/12/2026. O Zorvec existe em duas marcas (Encantia e Vinabel) e ainda não se sabe qual delas serviu de base dos preços coletados; **a confirmar**.
-
-[^mant-forum]: **Preço de outubro mantido** (R\$269,96/kg) por falta de cotação em novembro; nova cotação prevista para 21/12/2026.
-
-[^ridomil-nov]: Em novembro/2026 o Ridomil foi cotado a R\$175,00/kg, contra R\$145,00 em outubro (+20,7%), depois de quatro meses sem variação. **Valor a confirmar.**
+[^ridomil-nov]: Em novembro/2026 o Ridomil foi cotado a R\$175,00/kg, contra R\$145,00 em outubro (+20,7%), depois de quatro meses sem variação. Alta **confirmada** pela coordenação do projeto.
 
 Variação do subgrupo Fitossanitários (Uva): Jul/2024 → Ago/2026: **−14,6%**
 (recalculado com a correção do Ethrel 720); Ago → Set/2026: **+4,8%**. Treze
@@ -555,7 +551,7 @@ como provisórias.
 
 **Outubro/2026:** Set → Out: **−0,5%** (R\$12.858,30/ha → R\$12.787,82/ha). Principais altas: Silwet 806 e Cianamida Hidrogenada (Dormex); principais quedas: Delegate e Kumulus DF. Todos os 29 itens foram cotados em outubro. Itens com média de várias cotações em outubro: Dormex, CeraTrap, Silwet 806, Forum, Zorvec e Decis, entre outros.
 
-**Novembro/2026:** Out → Nov: **+0,3%** (R\$12.787,82/ha → R\$12.830,41/ha). Principais altas: Ridomil; principais quedas: Cianamida Hidrogenada (Dormex) e Kumulus DF. Variações de preço de 10% ou mais: Ridomil (+20,7%), Kumulus DF (−11,4%), Serenade (−10,3%). Quatro itens (CeraTrap, Tutor, Zorvec e Forum) ficaram com o preço de outubro por falta de cotação, a obter em 21/12/2026. Itens com média de várias cotações em novembro: Dormex, Ethrel 720, Silwet 806, Serenade, Decis e Kumulus, entre outros.
+**Novembro/2026:** Out → Nov: **+0,2%** (R\$12.787,82/ha → R\$12.810,41/ha). Principais altas: Ridomil e Tutor; principais quedas: Cianamida Hidrogenada (Dormex) e Kumulus DF. Variações de preço de 10% ou mais: Ridomil (+20,7%), Kumulus DF (−11,4%), Serenade (−10,3%). Todos os 29 itens foram cotados em novembro. Itens com média de várias cotações: Dormex, Ethrel 720, Silwet 806, Serenade, Decis e Kumulus, entre outros. O Zorvec é tratado como Vinabel em toda a série.
 
 Um item foi **excluído da cesta**: Karate Zeon, por não ter registro para a
 cultura da uva. Serenade, que ficou sem cotação em agosto, já tem preço desde
